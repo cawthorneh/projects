@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:20:11+00:00",
+  "generated_at": "2026-11-29T20:27:53+00:00",
   "window_days": 45,
   "categories": [
     {
@@ -21,7 +21,7 @@
       "label": "Policy & Codes",
       "short": "Policy",
       "blurb": "Rainwater law, plumbing codes, rebates, and water regulation.",
-      "count": 12
+      "count": 16
     },
     {
       "id": "positive",
@@ -34,10 +34,44 @@
   "counts": {
     "local": 18,
     "research": 16,
-    "policy": 12,
+    "policy": 16,
     "positive": 10
   },
   "items": [
+    {
+      "id": "gn_community_impact:ed68fa3812",
+      "title": "Q&A: Meet the Kyle City Council, District 4 runoff candidates",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOE9FNFlXWFVzM3FiM1dfNFJhU2NIUTlZSVhtVXlLR0hSVnFHSHFCd0VSanZQaWZlc3I2amppZmxVeW9nS2x1T3lTWXAyU1BJQ0F3cXdHM3AwS183QWRWQTVsb1RRemFpZ0NkUTE1dk42cVhoZ09wNWdJVk4yMjZyZ243Q1g0NUI3Vnh3LWNISDRjaUlWSU9kVUZ6Z0dwRWJ6NWVWalFycnplNkdKUGFES1JIamFJWW9aTHc?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOE9FNFlXWFVzM3FiM1dfNFJhU2NIUTlZSVhtVXlLR0hSVnFHSHFCd0VSanZQaWZlc3I2amppZmxVeW9nS2x1T3lTWXAyU1BJQ0F3cXdHM3AwS183QWRWQTVsb1RRemFpZ0NkUTE1dk42cVhoZ09wNWdJVk4yMjZyZ243Q1g0NUI3Vnh3LWNISDRjaUlWSU9kVUZ6Z0dwRWJ6NWVWalFycnplNkdKUGFES1JIamFJWW9aTHc?oc=5",
+      "source": "Community Impact Newspaper",
+      "source_id": "gn_community_impact",
+      "source_site": "https://communityimpact.com/",
+      "category": "local",
+      "scope": "local",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-11-26T04:15:00+00:00",
+      "published_ts": 1795666500,
+      "local": true,
+      "tags": [
+        "hill-country",
+        "policy"
+      ],
+      "score": 21.86,
+      "raw_score": 28.2,
+      "matched": {
+        "water": [
+          "runoff"
+        ],
+        "policy": [
+          "city council"
+        ],
+        "local": [
+          "kyle"
+        ]
+      }
+    },
     {
       "id": "gn_rainwater_research:b3fc377530",
       "title": "Study maps rainwater harvesting potential in Purulia",
@@ -57,7 +91,7 @@
       "tags": [
         "rainwater"
       ],
-      "score": 22.05,
+      "score": 21.23,
       "raw_score": 35.9,
       "matched": {
         "rainwater": [
@@ -88,7 +122,7 @@
       "tags": [
         "research"
       ],
-      "score": 19.78,
+      "score": 19.05,
       "raw_score": 21.5,
       "matched": {
         "water": [
@@ -103,30 +137,30 @@
       }
     },
     {
-      "id": "gn_good_environment_news:0331768d36",
-      "title": "Drinking water restored at Beaverhead Work Center in Gila National Forest",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaVFSaWpzTU5xcmhUNDdsaUpuSkd2cFFqd3dCU01hRkFLbndLS3NtSmNucFZqVnFnc2lGZ2hCclV0eHBEelRDLXZJRnNicHF5YlBzT3JldG90SElNaHlfd21uZEZ6ejAyTG5qMVFiMUJrVHI2Z2dxUmhOUV91LXdhWE1icmNMNkFaeXFrRHpnT1FRMGh6VzFJZTE1S1ZzQmN3bDFXc2x6NkNVZi1kRVY4aDRHMENSdEpoYTVlX0dUZEE1YU9r0gHKAUFVX3lxTE40REYzWjhvd1o1dzB0Wlc1MnJpSTdKLWRuVGx1X2c5OFpndEMwRmhUZlhtRjh5LVpLUm5OU1VGRUJLaW5QbzhCSXpEcnVjX1V4bXZjTzY2dWdtdjFxMnl4X0NIUUFXSHJXZDhDdzRyZFZwdWlmVExLT0xjQmh0VVZqbVdVR2Z0RjREMXYyX3dUWjZjWW56RGtjejZyRzJIY3ZXanRlTkJndjZDZVZBQTlXSkVFQnNHV1FlNTluUmdUYWVvOGZJLUdOaFE?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaVFSaWpzTU5xcmhUNDdsaUpuSkd2cFFqd3dCU01hRkFLbndLS3NtSmNucFZqVnFnc2lGZ2hCclV0eHBEelRDLXZJRnNicHF5YlBzT3JldG90SElNaHlfd21uZEZ6ejAyTG5qMVFiMUJrVHI2Z2dxUmhOUV91LXdhWE1icmNMNkFaeXFrRHpnT1FRMGh6VzFJZTE1S1ZzQmN3bDFXc2x6NkNVZi1kRVY4aDRHMENSdEpoYTVlX0dUZEE1YU9r0gHKAUFVX3lxTE40REYzWjhvd1o1dzB0Wlc1MnJpSTdKLWRuVGx1X2c5OFpndEMwRmhUZlhtRjh5LVpLUm5OU1VGRUJLaW5QbzhCSXpEcnVjX1V4bXZjTzY2dWdtdjFxMnl4X0NIUUFXSHJXZDhDdzRyZFZwdWlmVExLT0xjQmh0VVZqbVdVR2Z0RjREMXYyX3dUWjZjWW56RGtjejZyRzJIY3ZXanRlTkJndjZDZVZBQTlXSkVFQnNHV1FlNTluUmdUYWVvOGZJLUdOaFE?oc=5",
-      "source": "KTSM 9 News",
-      "source_id": "gn_good_environment_news",
+      "id": "gn_water_quality_research:96b1526cf5",
+      "title": "Study warns of rising groundwater salinity along Abda-Doukkala Coast - HESPRESS English",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMEhkcTQ4VzNxbHJ3ZTdJRkZwNW9hYU44clNvUnZqTmlGZ184aWtsR29yWWloNVYxVDM1aUV0R3hKaWhxdmVTdHk0WENLUDFFSkVoY2J0M20zSnllM2l0TFB2dU42eU1SOFczUTRBeDRCX3VxYnBuU1hIVVM4LTh5X0lYNHpwSTJwZkcwNFJ2OFRvcWN2U21iYjVBZV9rUG5VeGVUUF9uNA?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMEhkcTQ4VzNxbHJ3ZTdJRkZwNW9hYU44clNvUnZqTmlGZ184aWtsR29yWWloNVYxVDM1aUV0R3hKaWhxdmVTdHk0WENLUDFFSkVoY2J0M20zSnllM2l0TFB2dU42eU1SOFczUTRBeDRCX3VxYnBuU1hIVVM4LTh5X0lYNHpwSTJwZkcwNFJ2OFRvcWN2U21iYjVBZV9rUG5VeGVUUF9uNA?oc=5",
+      "source": "Morocco News",
+      "source_id": "gn_water_quality_research",
       "source_site": "https://news.google.com/",
-      "category": "positive",
+      "category": "research",
       "scope": "global",
       "summary": "",
       "author": "",
       "image": "",
-      "published": "2026-11-27T22:00:56+00:00",
-      "published_ts": 1795816856,
+      "published": "2026-11-29T11:46:37+00:00",
+      "published_ts": 1795952797,
       "local": false,
       "tags": [],
-      "score": 19.53,
-      "raw_score": 21.5,
+      "score": 18.92,
+      "raw_score": 19.4,
       "matched": {
         "water": [
-          "drinking water"
+          "groundwater"
         ],
-        "positive": [
-          "restored"
+        "research": [
+          "study"
         ]
       }
     },
@@ -147,7 +181,7 @@
       "published_ts": 1795795550,
       "local": false,
       "tags": [],
-      "score": 19.11,
+      "score": 18.4,
       "raw_score": 21.4,
       "matched": {
         "water": [
@@ -176,7 +210,7 @@
       "published_ts": 1795880580,
       "local": false,
       "tags": [],
-      "score": 18.54,
+      "score": 17.85,
       "raw_score": 19.4,
       "matched": {
         "water": [
@@ -188,11 +222,11 @@
       }
     },
     {
-      "id": "gn_epa_water:700e5ac0d6",
+      "id": "gn_epa_water:57d0bf0320",
       "title": "No drinking water contamination detected after Iowa lead detonation: EPA",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3IyVWMtN0ZaUk9iaDhhOUE2cGpKdWNNMGdLNWljLUxIblF2cFBSOENvbWc0MnI4UVVlQ1V4Vnc0SDFZTVl4bEJvNDNNSm9uNW1GZTA5VklwWXZYdTZDY1RFLVA1VDg2d3B5UEpJQ3lnSGhqemJ5dXYxaWFMOVJSNkRXR2FqRWFwZGdvc2VQclpmWVlnYTRvbHFrWnRqRGM3RmJtR1B0NUF6UXZDbmk40gG0AUFVX3lxTE16V2JwZk9KLWRoMFdJYk5FcWZoTEJUUFEzLXRxRWJXTFdreDlBRENFaTJvR2RYQ2Q0cERCMDdHSEIwV0VTb01Ka2pTY1VFVlU2Z09Zc1RzaTYyTldGTEdpbW1EOUpqSklJalFpQTlOenh4cVBxc3pHR0toejF5UzRreU9odUlGX1NNdXhocnhXVk1lcHl3VWRGY193am9rbmVsMFlpR0c3eVQtZzdnWlpIcGJXQQ?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3IyVWMtN0ZaUk9iaDhhOUE2cGpKdWNNMGdLNWljLUxIblF2cFBSOENvbWc0MnI4UVVlQ1V4Vnc0SDFZTVl4bEJvNDNNSm9uNW1GZTA5VklwWXZYdTZDY1RFLVA1VDg2d3B5UEpJQ3lnSGhqemJ5dXYxaWFMOVJSNkRXR2FqRWFwZGdvc2VQclpmWVlnYTRvbHFrWnRqRGM3RmJtR1B0NUF6UXZDbmk40gG0AUFVX3lxTE16V2JwZk9KLWRoMFdJYk5FcWZoTEJUUFEzLXRxRWJXTFdreDlBRENFaTJvR2RYQ2Q0cERCMDdHSEIwV0VTb01Ka2pTY1VFVlU2Z09Zc1RzaTYyTldGTEdpbW1EOUpqSklJalFpQTlOenh4cVBxc3pHR0toejF5UzRreU9odUlGX1NNdXhocnhXVk1lcHl3VWRGY193am9rbmVsMFlpR0c3eVQtZzdnWlpIcGJXQQ?oc=5",
-      "source": "Fox 59",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnJ3NWJQOWl4NDlCVi1CLXVBb0VMb0hjRmhnNU9SS2d6WUoxTUw4bWttaFdXcWp4N1R3Ymk0UV9wR3JHeGV2eFFZVDd3S1czZWd3eUpwdkIwb2xWTTRzUXNqMWUycTJkbExoR2N3REkzTU9HeUF3UDExZkFSdEhZSXJMazXSAYoBQVVfeXFMTUIxOHo2SUI0ZmpKZ2tTTUZ2VUFXQW12ZG05M1FhR2QwNzlmamVGNnc4VkpYQXg0aFFFMlBsbU9oS2lYaGFtNVhuN2pJMk1zbkM3NXUxeDBaeUo2T0dzek55V3N6b0xZYTdFbjZ4bGZQTE81NHhTdHRVNmQzUDhEdWk2bkZCZS1CalZR?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSnJ3NWJQOWl4NDlCVi1CLXVBb0VMb0hjRmhnNU9SS2d6WUoxTUw4bWttaFdXcWp4N1R3Ymk0UV9wR3JHeGV2eFFZVDd3S1czZWd3eUpwdkIwb2xWTTRzUXNqMWUycTJkbExoR2N3REkzTU9HeUF3UDExZkFSdEhZSXJMazXSAYoBQVVfeXFMTUIxOHo2SUI0ZmpKZ2tTTUZ2VUFXQW12ZG05M1FhR2QwNzlmamVGNnc4VkpYQXg0aFFFMlBsbU9oS2lYaGFtNVhuN2pJMk1zbkM3NXUxeDBaeUo2T0dzek55V3N6b0xZYTdFbjZ4bGZQTE81NHhTdHRVNmQzUDhEdWk2bkZCZS1CalZR?oc=5",
+      "source": "The Hill",
       "source_id": "gn_epa_water",
       "source_site": "https://www.epa.gov/newsreleases",
       "category": "policy",
@@ -200,11 +234,11 @@
       "summary": "",
       "author": "",
       "image": "",
-      "published": "2026-11-28T15:36:30+00:00",
-      "published_ts": 1795880190,
+      "published": "2026-11-28T14:41:00+00:00",
+      "published_ts": 1795876860,
       "local": false,
       "tags": [],
-      "score": 18.44,
+      "score": 17.71,
       "raw_score": 19.3,
       "matched": {
         "water": [
@@ -232,7 +266,7 @@
       "published_ts": 1795826679,
       "local": false,
       "tags": [],
-      "score": 17.76,
+      "score": 17.1,
       "raw_score": 19.4,
       "matched": {
         "water": [
@@ -240,6 +274,137 @@
         ],
         "research": [
           "study"
+        ]
+      }
+    },
+    {
+      "id": "gn_hill_country_water:73ef3751aa",
+      "title": "Texas launches new weapon to combat flash flooding following the devastating Texas Hill Country floods",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQekNHVzAyeUZXMjdhazZVN2t2QTU4MXhsNlg4eHpGS3RJOGhXZFRBb1B0bUJHUllOTGtpd0d3bXlvS1FNcFNHLTlsREYzcjJoajFzLWJ6NV9KdTI1cDRpYUhyMkp3UjB1aEdDRnlnc0F1b202cW5uUFhVWkF3ZnRIZ0RORm4xcjlGTU0yWFRYTDdvTzU3MFVOUnluaTVFaHJPZkVrYlc4WFB4aE9EWWt4LWhIck9MUVZiX2lvNtIBwgFBVV95cUxNbl9wZHUybF9pNW9KZXdCci00SlF3V19IMjhUbUF1NERlV3JxMGtRSFhSS1NxTEJVYTlpS1hVQ3c1WkxZOW1IdHZFbE9IQ0NGY0FTOUtvVThrNmlUY3VPb1E4YUN3Yl9FTU9obnZDUVVMTkVMMC05ajE5VVVGckMzeHVpZGVuTzNHMmVtZVA4Yl9Mb0lLLVQwX09qTEhaUDZtbmMwVHhrbVViMVNVVlMxVkNtLVpyTkREVDhuT2c0TG5QZw?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQekNHVzAyeUZXMjdhazZVN2t2QTU4MXhsNlg4eHpGS3RJOGhXZFRBb1B0bUJHUllOTGtpd0d3bXlvS1FNcFNHLTlsREYzcjJoajFzLWJ6NV9KdTI1cDRpYUhyMkp3UjB1aEdDRnlnc0F1b202cW5uUFhVWkF3ZnRIZ0RORm4xcjlGTU0yWFRYTDdvTzU3MFVOUnluaTVFaHJPZkVrYlc4WFB4aE9EWWt4LWhIck9MUVZiX2lvNtIBwgFBVV95cUxNbl9wZHUybF9pNW9KZXdCci00SlF3V19IMjhUbUF1NERlV3JxMGtRSFhSS1NxTEJVYTlpS1hVQ3c1WkxZOW1IdHZFbE9IQ0NGY0FTOUtvVThrNmlUY3VPb1E4YUN3Yl9FTU9obnZDUVVMTkVMMC05ajE5VVVGckMzeHVpZGVuTzNHMmVtZVA4Yl9Mb0lLLVQwX09qTEhaUDZtbmMwVHhrbVViMVNVVlMxVkNtLVpyTkREVDhuT2c0TG5QZw?oc=5",
+      "source": "FOX Weather",
+      "source_id": "gn_hill_country_water",
+      "source_site": "https://news.google.com/",
+      "category": "local",
+      "scope": "local",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-11-21T19:26:00+00:00",
+      "published_ts": 1795289160,
+      "local": true,
+      "tags": [
+        "hill-country"
+      ],
+      "score": 17.06,
+      "raw_score": 29.8,
+      "matched": {
+        "water": [
+          "flooding"
+        ],
+        "positive": [
+          "launches"
+        ],
+        "local": [
+          "hill country"
+        ],
+        "region": [
+          "texas",
+          "texas hill country"
+        ]
+      }
+    },
+    {
+      "id": "gn_texas_water_policy:228648d1b0",
+      "title": "Lone Star Groundwater Conservation District marks 25 years of managing Montgomery County's main water source",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSDlCLS01eWo2RW5NT05tZFZfSDRGY0V6c3U4NmphZERYeTN4eDZXdWJjZjdhYkJTTmtUaGZVajRKcXlqN3p0U1BxUmJldDRGeWlla3JJVFJIZERwemF1WWIyb1JTMGYyVG1XaW9BRFNrZTBGZkszLUlKV2lpbTJHWkVzM3ZFY0VzZGxPTFlIUWw1amNDeUtTaUphNWNTOG9hOG1ETWtEOE9DLUJRWjNkTGZCcnA2d05jV2F0VklnenJGbkJnUGg1SWMtSnZ5bE9BYXpUNkZLZUN4cUxJZ0NRT3pPU2J0UlUwV0E4N1BDa011MVI4WjAyYzR3?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSDlCLS01eWo2RW5NT05tZFZfSDRGY0V6c3U4NmphZERYeTN4eDZXdWJjZjdhYkJTTmtUaGZVajRKcXlqN3p0U1BxUmJldDRGeWlla3JJVFJIZERwemF1WWIyb1JTMGYyVG1XaW9BRFNrZTBGZkszLUlKV2lpbTJHWkVzM3ZFY0VzZGxPTFlIUWw1amNDeUtTaUphNWNTOG9hOG1ETWtEOE9DLUJRWjNkTGZCcnA2d05jV2F0VklnenJGbkJnUGg1SWMtSnZ5bE9BYXpUNkZLZUN4cUxJZ0NRT3pPU2J0UlUwV0E4N1BDa011MVI4WjAyYzR3?oc=5",
+      "source": "Community Impact Newspaper",
+      "source_id": "gn_texas_water_policy",
+      "source_site": "https://news.google.com/",
+      "category": "policy",
+      "scope": "state",
+      "summary": "Lone Star Groundwater Conservation District marks 25 years of managing Montgomery County's main water source Community Impact Newspaper",
+      "author": "",
+      "image": "",
+      "published": "2026-11-24T03:00:00+00:00",
+      "published_ts": 1795489200,
+      "local": false,
+      "tags": [],
+      "score": 16.0,
+      "raw_score": 23.8,
+      "matched": {
+        "water": [
+          "groundwater"
+        ],
+        "policy": [
+          "conservation district"
+        ],
+        "region": [
+          "groundwater conservation district"
+        ]
+      }
+    },
+    {
+      "id": "gn_texas_water_policy:66884f8b77",
+      "title": "TCEQ to Weigh Petition for Canyon Lake Wastewater Discharge Ban Nov. 18",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnNOR0FKR1NQVXJoREhKTVl1Yldwa1A1UFVudm5OSmRPRGpET3R5SmMxVTNhR2FuQ18yVzJhaGJyR3lxV0NneExHdlFSWWFERWhDd21GMXZLUGtINTlSSVdDTGFpYVdteHZVb1ZadkVMT3BpWEE1Y3U5dG40OFBVNjZfeklac3UzblpTNDhHbFFDeWdsUk1uZg?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObnNOR0FKR1NQVXJoREhKTVl1Yldwa1A1UFVudm5OSmRPRGpET3R5SmMxVTNhR2FuQ18yVzJhaGJyR3lxV0NneExHdlFSWWFERWhDd21GMXZLUGtINTlSSVdDTGFpYVdteHZVb1ZadkVMT3BpWEE1Y3U5dG40OFBVNjZfeklac3UzblpTNDhHbFFDeWdsUk1uZg?oc=5",
+      "source": "The Texas Dispatch",
+      "source_id": "gn_texas_water_policy",
+      "source_site": "https://news.google.com/",
+      "category": "policy",
+      "scope": "state",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-11-17T14:03:53+00:00",
+      "published_ts": 1794924233,
+      "local": true,
+      "tags": [
+        "hill-country"
+      ],
+      "score": 15.3,
+      "raw_score": 35.8,
+      "matched": {
+        "water": [
+          "wastewater"
+        ],
+        "policy": [
+          "tceq"
+        ],
+        "local": [
+          "canyon lake"
+        ],
+        "region": [
+          "tceq",
+          "texas"
+        ]
+      }
+    },
+    {
+      "id": "gn_good_environment_news:0f39cc991c",
+      "title": "Gianserra Wins Sustainability Award for Forest Restoration",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0xxRk9oMjJhRVBzTzhCa29aYmFLVElYbHhrM2RYbzU1UUVsdTcyVG5Gcmhjb3hNX2J6b05sck5xU2lOYWZxRnc5dmVvdlZGS1V4WWJhQmFKalZSRXlGQy16MkxTWTVQVGxtTmpkRVBtTkxzc2xQd2RsRUFXV3RiODFubnZXMy1qRU4xUg?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0xxRk9oMjJhRVBzTzhCa29aYmFLVElYbHhrM2RYbzU1UUVsdTcyVG5Gcmhjb3hNX2J6b05sck5xU2lOYWZxRnc5dmVvdlZGS1V4WWJhQmFKalZSRXlGQy16MkxTWTVQVGxtTmpkRVBtTkxzc2xQd2RsRUFXV3RiODFubnZXMy1qRU4xUg?oc=5",
+      "source": "Wisevoter",
+      "source_id": "gn_good_environment_news",
+      "source_site": "https://news.google.com/",
+      "category": "positive",
+      "scope": "global",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-11-29T12:18:18+00:00",
+      "published_ts": 1795954698,
+      "local": false,
+      "tags": [],
+      "score": 15.14,
+      "raw_score": 15.5,
+      "matched": {
+        "positive": [
+          "restoration",
+          "wins"
         ]
       }
     },
@@ -260,7 +425,7 @@
       "published_ts": 1795662233,
       "local": false,
       "tags": [],
-      "score": 15.56,
+      "score": 14.99,
       "raw_score": 19.4,
       "matched": {
         "water": [
@@ -291,7 +456,7 @@
       "published_ts": 1795636920,
       "local": false,
       "tags": [],
-      "score": 15.25,
+      "score": 14.68,
       "raw_score": 19.4,
       "matched": {
         "water": [
@@ -299,69 +464,6 @@
         ],
         "research": [
           "research"
-        ]
-      }
-    },
-    {
-      "id": "gn_water_quality_research:aa2cd1015b",
-      "title": "Water quality after Kona storms assessed by UH scientists, community",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kYUxtWHZhY1lCaUxEby0tclFfTGVjdHZwVTZ3Q0VobWFFUXBYMU9DOFNIekZabGlqZGlhQUxYYzZsdDZWa2k5bmVSanJOc2tEc0toTzdNUk1BOXVjbWVHdzNFR1NTVUktMzRxNDBFTmVzYk0?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kYUxtWHZhY1lCaUxEby0tclFfTGVjdHZwVTZ3Q0VobWFFUXBYMU9DOFNIekZabGlqZGlhQUxYYzZsdDZWa2k5bmVSanJOc2tEc0toTzdNUk1BOXVjbWVHdzNFR1NTVUktMzRxNDBFTmVzYk0?oc=5",
-      "source": "University of Hawaii System",
-      "source_id": "gn_water_quality_research",
-      "source_site": "https://news.google.com/",
-      "category": "research",
-      "scope": "global",
-      "summary": "",
-      "author": "",
-      "image": "",
-      "published": "2026-11-24T01:49:46+00:00",
-      "published_ts": 1795484986,
-      "local": false,
-      "tags": [],
-      "score": 14.89,
-      "raw_score": 21.4,
-      "matched": {
-        "water": [
-          "water quality"
-        ],
-        "research": [
-          "scientists",
-          "university"
-        ]
-      }
-    },
-    {
-      "id": "gn_aquifers:228648d1b0",
-      "title": "Lone Star Groundwater Conservation District marks 25 years of managing Montgomery County's main water source",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSDlCLS01eWo2RW5NT05tZFZfSDRGY0V6c3U4NmphZERYeTN4eDZXdWJjZjdhYkJTTmtUaGZVajRKcXlqN3p0U1BxUmJldDRGeWlla3JJVFJIZERwemF1WWIyb1JTMGYyVG1XaW9BRFNrZTBGZkszLUlKV2lpbTJHWkVzM3ZFY0VzZGxPTFlIUWw1amNDeUtTaUphNWNTOG9hOG1ETWtEOE9DLUJRWjNkTGZCcnA2d05jV2F0VklnenJGbkJnUGg1SWMtSnZ5bE9BYXpUNkZLZUN4cUxJZ0NRT3pPU2J0UlUwV0E4N1BDa011MVI4WjAyYzR3?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSDlCLS01eWo2RW5NT05tZFZfSDRGY0V6c3U4NmphZERYeTN4eDZXdWJjZjdhYkJTTmtUaGZVajRKcXlqN3p0U1BxUmJldDRGeWlla3JJVFJIZERwemF1WWIyb1JTMGYyVG1XaW9BRFNrZTBGZkszLUlKV2lpbTJHWkVzM3ZFY0VzZGxPTFlIUWw1amNDeUtTaUphNWNTOG9hOG1ETWtEOE9DLUJRWjNkTGZCcnA2d05jV2F0VklnenJGbkJnUGg1SWMtSnZ5bE9BYXpUNkZLZUN4cUxJZ0NRT3pPU2J0UlUwV0E4N1BDa011MVI4WjAyYzR3?oc=5",
-      "source": "Community Impact Newspaper",
-      "source_id": "gn_aquifers",
-      "source_site": "https://news.google.com/",
-      "category": "local",
-      "scope": "local",
-      "summary": "Lone Star Groundwater Conservation District marks 25 years of managing Montgomery County's main water source Community Impact Newspaper",
-      "author": "",
-      "image": "",
-      "published": "2026-11-24T03:00:00+00:00",
-      "published_ts": 1795489200,
-      "local": true,
-      "tags": [
-        "hill-country",
-        "policy"
-      ],
-      "score": 14.45,
-      "raw_score": 20.7,
-      "matched": {
-        "water": [
-          "groundwater"
-        ],
-        "policy": [
-          "conservation district"
-        ],
-        "region": [
-          "groundwater conservation district"
         ]
       }
     },
@@ -384,7 +486,7 @@
       "tags": [
         "rainwater"
       ],
-      "score": 14.39,
+      "score": 13.85,
       "raw_score": 37.9,
       "matched": {
         "rainwater": [
@@ -410,15 +512,40 @@
       "summary": "",
       "author": "",
       "image": "",
-      "published": "2026-11-28T18:09:00+00:00",
-      "published_ts": 1795889340,
+      "published": "2026-11-29T18:35:00+00:00",
+      "published_ts": 1795977300,
       "local": false,
       "tags": [],
-      "score": 13.0,
+      "score": 13.43,
       "raw_score": 13.5,
       "matched": {
         "positive": [
           "recovery"
+        ]
+      }
+    },
+    {
+      "id": "gn_good_environment_news:fa2f22bd17",
+      "title": "Provincial funding boosts wetland restoration in St. Clair Region",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNy1CV0dneFUxZ1FnUVRhWTBPbzdjOUFNc0N6T3B4N21ITzRPaktrYXpZSVc4TEpPc1ZoMjdHOGg0QlpfN2RfNmM4Vmx6bWQyd3g3eTd0Z3pOSmU4TTFGRGMzZzdRZ0FLakd1ZmNUT3RaZWgzMmJxc0puVkNCR0gtc2RpVFVxSnZNZk90ZzRHXzhnT2UzSDIxdXBOT1RzeHFXcUZBWkt1Z0J1OGUwRmJV?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNy1CV0dneFUxZ1FnUVRhWTBPbzdjOUFNc0N6T3B4N21ITzRPaktrYXpZSVc4TEpPc1ZoMjdHOGg0QlpfN2RfNmM4Vmx6bWQyd3g3eTd0Z3pOSmU4TTFGRGMzZzdRZ0FLakd1ZmNUT3RaZWgzMmJxc0puVkNCR0gtc2RpVFVxSnZNZk90ZzRHXzhnT2UzSDIxdXBOT1RzeHFXcUZBWkt1Z0J1OGUwRmJV?oc=5",
+      "source": "CK News Today",
+      "source_id": "gn_good_environment_news",
+      "source_site": "https://news.google.com/",
+      "category": "positive",
+      "scope": "global",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-11-29T11:34:52+00:00",
+      "published_ts": 1795952092,
+      "local": false,
+      "tags": [],
+      "score": 13.16,
+      "raw_score": 13.5,
+      "matched": {
+        "positive": [
+          "restoration"
         ]
       }
     },
@@ -441,7 +568,7 @@
       "tags": [
         "rainwater"
       ],
-      "score": 12.72,
+      "score": 12.24,
       "raw_score": 35.9,
       "matched": {
         "rainwater": [
@@ -450,6 +577,56 @@
         ],
         "research": [
           "university"
+        ]
+      }
+    },
+    {
+      "id": "gn_good_environment_news:90826a1e2a",
+      "title": "McPhillips complete £2.9m Kidderminster park restoration for Wyre Forest District Council",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcUJnSDBsUHJNNnI1bVFjV0I0RUlsN1ZMdW9wZTN2UjgzZlBDMG1VMTFhOXU5VnMzY1RsN1ZKcXd1ck5HdDA1THRDNm9HSFByUnhUaFlsMWo2RHJyV3ZHWlU2ZUt6dDZuZS1jdVI5dUhDWWsyZFF4cGtjU2JiVDBtcVJZQ2pUZ3hxbno4V0liZWJhNm9aR0NmdDNtSTZacU5QNXFFSndzaFdUcVFTb1ZrbDNvRFE3SnhBdENpMmpKVnZWeXFtZ2NKcFB2RkQyREZnbjVkYjB0Q2x4QQ?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcUJnSDBsUHJNNnI1bVFjV0I0RUlsN1ZMdW9wZTN2UjgzZlBDMG1VMTFhOXU5VnMzY1RsN1ZKcXd1ck5HdDA1THRDNm9HSFByUnhUaFlsMWo2RHJyV3ZHWlU2ZUt6dDZuZS1jdVI5dUhDWWsyZFF4cGtjU2JiVDBtcVJZQ2pUZ3hxbno4V0liZWJhNm9aR0NmdDNtSTZacU5QNXFFSndzaFdUcVFTb1ZrbDNvRFE3SnhBdENpMmpKVnZWeXFtZ2NKcFB2RkQyREZnbjVkYjB0Q2x4QQ?oc=5",
+      "source": "Horticulture Week",
+      "source_id": "gn_good_environment_news",
+      "source_site": "https://news.google.com/",
+      "category": "positive",
+      "scope": "global",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-11-28T10:26:16+00:00",
+      "published_ts": 1795861576,
+      "local": false,
+      "tags": [],
+      "score": 12.24,
+      "raw_score": 13.5,
+      "matched": {
+        "positive": [
+          "restoration"
+        ]
+      }
+    },
+    {
+      "id": "gn_good_environment_news:90cacf6136",
+      "title": "Indigenous trees drive restoration of Nairobi’s Karura Forest",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMmlVS3FFdVJmX2dMcmE4V3JkLXdOSUtuYVB3WWpSUWZVdG4tbWZpQmxTS1h6b2FLWHIwdHRQZ2tyM3R6M3pxSXdIYTRnQnprTUF3SnFFLV9rZXk0TkUzUVZsUEVVamdIVjBIODZHQ1Y2WV82clkzeUV5QlF4OVZaNElGUWRGcGlhV3ZidFVUamRBTmgz?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMmlVS3FFdVJmX2dMcmE4V3JkLXdOSUtuYVB3WWpSUWZVdG4tbWZpQmxTS1h6b2FLWHIwdHRQZ2tyM3R6M3pxSXdIYTRnQnprTUF3SnFFLV9rZXk0TkUzUVZsUEVVamdIVjBIODZHQ1Y2WV82clkzeUV5QlF4OVZaNElGUWRGcGlhV3ZidFVUamRBTmgz?oc=5",
+      "source": "Talk Africa",
+      "source_id": "gn_good_environment_news",
+      "source_site": "https://news.google.com/",
+      "category": "positive",
+      "scope": "global",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-11-28T10:11:42+00:00",
+      "published_ts": 1795860702,
+      "local": false,
+      "tags": [],
+      "score": 12.23,
+      "raw_score": 13.5,
+      "matched": {
+        "positive": [
+          "restoration"
         ]
       }
     },
@@ -472,7 +649,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 12.46,
+      "score": 11.99,
       "raw_score": 17.6,
       "matched": {
         "water": [
@@ -487,30 +664,60 @@
       }
     },
     {
-      "id": "gn_epa_water:1e358f3880",
-      "title": "Experts Urge EPA to Tackle Public Health Crisis of Nitrates in Drinking Water",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGJLTnFIYS1PS05zTEFMMFpCWTNTdnRNRTV3dFNUV1ZKaXduMkxyekI0NVBzb3FGNExVdzFyNE9seWRKczVEU3hRVnV2T1RZdi1POXVXN0pPNzBwY2dyczRYdl9McWRLTXoxRGdyNklFam1FSXRzbHVaazZfV0hYVTFDLTZXdzJRSTdUdDhPZDZZVkdLVTBLaUhab1p1bHRKVzliR0E4ekdlZ2FU?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGJLTnFIYS1PS05zTEFMMFpCWTNTdnRNRTV3dFNUV1ZKaXduMkxyekI0NVBzb3FGNExVdzFyNE9seWRKczVEU3hRVnV2T1RZdi1POXVXN0pPNzBwY2dyczRYdl9McWRLTXoxRGdyNklFam1FSXRzbHVaazZfV0hYVTFDLTZXdzJRSTdUdDhPZDZZVkdLVTBLaUhab1p1bHRKVzliR0E4ekdlZ2FU?oc=5",
-      "source": "Truthout",
-      "source_id": "gn_epa_water",
-      "source_site": "https://www.epa.gov/newsreleases",
+      "id": "gn_texas_water_policy:eac5c390f4",
+      "title": "Residents demand water quality protections for Canyon Lake",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0I0TmZqVDJZVEZFWFhNVHFVbWNnM2FoVzlTaW5fTjhETFJfM0h5dkdHNHdqclpoN2lkSzhhdEoxMUNuUDhJc0txNXZqblpoREVQUTl1RVFGQXNnbVZ5cWdVOERrODNGZVZmVFJuYl9qckhxZF9yQ2J0MDFDSVRjcjUwMmxTUmI2a1NLTllnTjdJTW90c1lIUndZRVJGTk9melAzZXpFTFk5bmVnajBWaEx1dV9jX0ZuZFRCYQ?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0I0TmZqVDJZVEZFWFhNVHFVbWNnM2FoVzlTaW5fTjhETFJfM0h5dkdHNHdqclpoN2lkSzhhdEoxMUNuUDhJc0txNXZqblpoREVQUTl1RVFGQXNnbVZ5cWdVOERrODNGZVZmVFJuYl9qckhxZF9yQ2J0MDFDSVRjcjUwMmxTUmI2a1NLTllnTjdJTW90c1lIUndZRVJGTk9melAzZXpFTFk5bmVnajBWaEx1dV9jX0ZuZFRCYQ?oc=5",
+      "source": "KVUE",
+      "source_id": "gn_texas_water_policy",
+      "source_site": "https://news.google.com/",
       "category": "policy",
-      "scope": "national",
+      "scope": "state",
       "summary": "",
       "author": "",
       "image": "",
-      "published": "2026-11-22T16:04:21+00:00",
-      "published_ts": 1795363461,
-      "local": false,
-      "tags": [],
-      "score": 12.18,
-      "raw_score": 19.3,
+      "published": "2026-11-18T08:00:00+00:00",
+      "published_ts": 1794988800,
+      "local": true,
+      "tags": [
+        "hill-country"
+      ],
+      "score": 11.61,
+      "raw_score": 25.8,
       "matched": {
         "water": [
-          "drinking water"
+          "water quality"
         ],
-        "policy": [
-          "epa"
+        "local": [
+          "canyon lake"
+        ]
+      }
+    },
+    {
+      "id": "gn_texas_water_policy:8b427233ab",
+      "title": "HB 1262: Plats Must Show Enough Groundwater",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41U3dfWGM4eE1xbTVscHZKVHBHa0RzLWV5VThWUmtDU2QxSENSbmp5TDY4NGk1Z2YwWG9xTTJ3SElzby12TUNpZFdCbGc4d2c1RnQ1blFXcnE0Ynd6ankyZDZsOUJqZHNfX0dyWXByV3JzcDl2X1hmcjBrRU0?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41U3dfWGM4eE1xbTVscHZKVHBHa0RzLWV5VThWUmtDU2QxSENSbmp5TDY4NGk1Z2YwWG9xTTJ3SElzby12TUNpZFdCbGc4d2c1RnQ1blFXcnE0Ynd6ankyZDZsOUJqZHNfX0dyWXByV3JzcDl2X1hmcjBrRU0?oc=5",
+      "source": "The Texas Dispatch",
+      "source_id": "gn_texas_water_policy",
+      "source_site": "https://news.google.com/",
+      "category": "policy",
+      "scope": "state",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-11-23T12:50:45+00:00",
+      "published_ts": 1795438245,
+      "local": false,
+      "tags": [],
+      "score": 11.49,
+      "raw_score": 17.8,
+      "matched": {
+        "water": [
+          "groundwater"
+        ],
+        "region": [
+          "texas"
         ]
       }
     },
@@ -534,7 +741,7 @@
         "hill-country",
         "research"
       ],
-      "score": 11.32,
+      "score": 10.9,
       "raw_score": 16.2,
       "matched": {
         "water": [
@@ -546,28 +753,29 @@
       }
     },
     {
-      "id": "gn_good_environment_news:1fac562f66",
-      "title": "Bergman Urges Congressional Leadership to Replenish Emergency Forest Restoration Funding",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWnR6Zm9TS2swcW05MHpabElKYTNhTnRYUTI1Nmo0QnVrS3VNeFBkalB0em40dkMtbXBMMTVPV0VnX1g0dnBrak40NGVOZEw2SXhVMjBDS1VwOGIyUWtCV3lEMTZYSW80X0JZcnltOXBjQkFfTG1Vak1lUzU1N1Z6RF9PS1U0ZzdFS3ZhMnN1RnpuM3FGOTZQNjNKZEp4c3RNU1V4dW43Vk5hZEc1ZzdlLUNGdTlYOUh3ZmFuMjB3?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWnR6Zm9TS2swcW05MHpabElKYTNhTnRYUTI1Nmo0QnVrS3VNeFBkalB0em40dkMtbXBMMTVPV0VnX1g0dnBrak40NGVOZEw2SXhVMjBDS1VwOGIyUWtCV3lEMTZYSW80X0JZcnltOXBjQkFfTG1Vak1lUzU1N1Z6RF9PS1U0ZzdFS3ZhMnN1RnpuM3FGOTZQNjNKZEp4c3RNU1V4dW43Vk5hZEc1ZzdlLUNGdTlYOUh3ZmFuMjB3?oc=5",
-      "source": "EUP News",
-      "source_id": "gn_good_environment_news",
+      "id": "gn_hays_blanco:749188d8de",
+      "title": "Tacoma residents prepare for potential coastal flooding",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVWhUclpUT0pfM2NkRE9yRFB1UmhETncwOHlHZklpdnBlVHlRWWNCZURvRlBvWFFNblByY0FEaURhckhYYVBhTzJBQUZoRkk1MVUtVjZzenhaWHcxb2IxRXE2cGxteUJ1bWw0R2hxVzdXQ0RJZGlPNlVzb2c5ZXVCUGNhV3NhU0lOM3pHOXA4ZnhPNGNiTjRCcGp0dmJZWDR5TkYyZFpPcUl1OElpTGlCREVGOUpFOEh3LXdTajJVOTlxYkpRT0w3T0dHNXpGOXM3Z01BdDdTVzlLT0phcDFYMGdDdw?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVWhUclpUT0pfM2NkRE9yRFB1UmhETncwOHlHZklpdnBlVHlRWWNCZURvRlBvWFFNblByY0FEaURhckhYYVBhTzJBQUZoRkk1MVUtVjZzenhaWHcxb2IxRXE2cGxteUJ1bWw0R2hxVzdXQ0RJZGlPNlVzb2c5ZXVCUGNhV3NhU0lOM3pHOXA4ZnhPNGNiTjRCcGp0dmJZWDR5TkYyZFpPcUl1OElpTGlCREVGOUpFOEh3LXdTajJVOTlxYkpRT0w3T0dHNXpGOXM3Z01BdDdTVzlLT0phcDFYMGdDdw?oc=5",
+      "source": "KING5.com",
+      "source_id": "gn_hays_blanco",
       "source_site": "https://news.google.com/",
-      "category": "positive",
-      "scope": "global",
+      "category": "local",
+      "scope": "local",
       "summary": "",
       "author": "",
       "image": "",
-      "published": "2026-11-24T16:10:01+00:00",
-      "published_ts": 1795536601,
-      "local": false,
-      "tags": [],
-      "score": 11.24,
-      "raw_score": 15.5,
+      "published": "2026-11-26T02:54:00+00:00",
+      "published_ts": 1795661640,
+      "local": true,
+      "tags": [
+        "hill-country"
+      ],
+      "score": 10.73,
+      "raw_score": 13.9,
       "matched": {
-        "positive": [
-          "replenish",
-          "restoration"
+        "water": [
+          "flooding"
         ]
       }
     },
@@ -590,7 +798,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 10.99,
+      "score": 10.58,
       "raw_score": 25.2,
       "matched": {
         "water": [
@@ -618,7 +826,7 @@
       "published_ts": 1795796415,
       "local": false,
       "tags": [],
-      "score": 10.9,
+      "score": 10.49,
       "raw_score": 12.2,
       "matched": {
         "water": [
@@ -650,7 +858,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 10.49,
+      "score": 10.1,
       "raw_score": 29.6,
       "matched": {
         "water": [
@@ -683,7 +891,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 10.49,
+      "score": 10.1,
       "raw_score": 13.6,
       "matched": {
         "water": [
@@ -692,82 +900,29 @@
       }
     },
     {
-      "id": "gn_hays_blanco:f082cdd675",
-      "title": "Broward mobile home residents brace for more flooding, asking officials for standby pump",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdURiRzJQalFtNzZnYzJ0Y1dqb0ZKWDVFNVBmejUtazB3Q09TRjZJNmlUR3RNQVBpLWFYY29wR250RGtaT3liRFFPMGFFakk3MzM2WkpQNkFrMHdwOUFuQ011ODhTTmNXUDVhNEpFRHN6elpEc1ZycTNNd0RGeElHRFAtZk56aXJLYzNQb1B3SDZzS2NzYjc0Wjluc0VjNjVkUTBmMTV3?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdURiRzJQalFtNzZnYzJ0Y1dqb0ZKWDVFNVBmejUtazB3Q09TRjZJNmlUR3RNQVBpLWFYY29wR250RGtaT3liRFFPMGFFakk3MzM2WkpQNkFrMHdwOUFuQ011ODhTTmNXUDVhNEpFRHN6elpEc1ZycTNNd0RGeElHRFAtZk56aXJLYzNQb1B3SDZzS2NzYjc0Wjluc0VjNjVkUTBmMTV3?oc=5",
-      "source": "CBS News",
-      "source_id": "gn_hays_blanco",
+      "id": "gn_rainwater_policy:4a0eb65e25",
+      "title": "Is it legal to collect rainwater in Georgia? Here's what to know",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSERmOVAteWFSZk9uc0IzNmRpcVFGNTdIVGNjRzVuWFVmNUQwMDA4UHVHRWMtU0ZUNm05UDJuQVZadEZ3T3dreld1QUtza01OLWtDVC1uNE5YN0pmMDZhTnNZeUF5aGxiNGppREFDaU9CbGRuekRfaDhXS1lPUjRWb1EtM05pcmdzWlNDTU1YY1BJcWpBNEgwbFdhNzQxSlJ1ZW1nNklfejRFbDl4Y2hwelNYOFRHY0J0MjJ0TWRIcUlXSy1Ha2Z3bEV3?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSERmOVAteWFSZk9uc0IzNmRpcVFGNTdIVGNjRzVuWFVmNUQwMDA4UHVHRWMtU0ZUNm05UDJuQVZadEZ3T3dreld1QUtza01OLWtDVC1uNE5YN0pmMDZhTnNZeUF5aGxiNGppREFDaU9CbGRuekRfaDhXS1lPUjRWb1EtM05pcmdzWlNDTU1YY1BJcWpBNEgwbFdhNzQxSlJ1ZW1nNklfejRFbDl4Y2hwelNYOFRHY0J0MjJ0TWRIcUlXSy1Ha2Z3bEV3?oc=5",
+      "source": "Savannah Morning News",
+      "source_id": "gn_rainwater_policy",
       "source_site": "https://news.google.com/",
-      "category": "local",
-      "scope": "local",
+      "category": "policy",
+      "scope": "national",
       "summary": "",
       "author": "",
       "image": "",
-      "published": "2026-11-24T23:47:00+00:00",
-      "published_ts": 1795564020,
-      "local": true,
+      "published": "2026-11-13T08:00:00+00:00",
+      "published_ts": 1794556800,
+      "local": false,
       "tags": [
-        "hill-country"
+        "rainwater"
       ],
-      "score": 10.31,
-      "raw_score": 13.9,
+      "score": 9.55,
+      "raw_score": 30.0,
       "matched": {
-        "water": [
-          "flooding"
-        ]
-      }
-    },
-    {
-      "id": "gn_good_environment_news:9c47e1a4d8",
-      "title": "Africa’s richest king’s Al Mada funds 1,000-hectare argan forest restoration as Morocco steps up efforts to protect its prized natural resource",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbDFjZUpWTDdwNFNyTDR4WU5MWlAtRGRvYnphc3o1T2pjbGNnaFFRZl9lUnNkTE9Ed183WXAxOG1yQ3JFeU8xUlJkTEJfUEFGbW5EaVNjSEVSMUs2MTRjWkJBQ0RCY3BwMjh5OURkNU1zb3dLZ05ab0p4QnZ0NTdYRzNsN2ZyeVZnTklwbzVxUm8wSlJRRkNyZGd5ZThHNFUxWUpYSHlLVkM0VkJRaTgwekJrMlprZzBoNk9TM1I0dWRNd2dGc21jdS1nWFhyanJsNEtFSnRRUlE?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbDFjZUpWTDdwNFNyTDR4WU5MWlAtRGRvYnphc3o1T2pjbGNnaFFRZl9lUnNkTE9Ed183WXAxOG1yQ3JFeU8xUlJkTEJfUEFGbW5EaVNjSEVSMUs2MTRjWkJBQ0RCY3BwMjh5OURkNU1zb3dLZ05ab0p4QnZ0NTdYRzNsN2ZyeVZnTklwbzVxUm8wSlJRRkNyZGd5ZThHNFUxWUpYSHlLVkM0VkJRaTgwekJrMlprZzBoNk9TM1I0dWRNd2dGc21jdS1nWFhyanJsNEtFSnRRUlE?oc=5",
-      "source": "Business Insider Africa",
-      "source_id": "gn_good_environment_news",
-      "source_site": "https://news.google.com/",
-      "category": "positive",
-      "scope": "global",
-      "summary": "Africa’s richest king’s Al Mada funds 1,000-hectare argan forest restoration as Morocco steps up efforts to protect its prized natural resource Business Insider Africa",
-      "author": "",
-      "image": "",
-      "published": "2026-11-24T17:17:38+00:00",
-      "published_ts": 1795540658,
-      "local": false,
-      "tags": [],
-      "score": 9.82,
-      "raw_score": 13.5,
-      "matched": {
-        "positive": [
-          "restoration"
-        ]
-      }
-    },
-    {
-      "id": "gn_good_environment_news:79c665d372",
-      "title": "Master Watershed Steward Ed Hawkey Outreach Initiative In Bucks County Fuels Restoration Efforts",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLTE4TnpMeTViUDhuc2RKRG5sZm9aZ0ZMYmZ4N2FlQmhHR202c3I2QXBLWDhPRk5PaElPOG1XWnI4dTYweDFJRU8tSnNUblhqblhnczh2UnhxLWZsT2tFRzBnTnQ0ZGtDYmpvcnQ2MWVqSUFFTE9xdlV3c0p6Y0FOdkxmemRZVGxvMDZaeFY5RQ?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLTE4TnpMeTViUDhuc2RKRG5sZm9aZ0ZMYmZ4N2FlQmhHR202c3I2QXBLWDhPRk5PaElPOG1XWnI4dTYweDFJRU8tSnNUblhqblhnczh2UnhxLWZsT2tFRzBnTnQ0ZGtDYmpvcnQ2MWVqSUFFTE9xdlV3c0p6Y0FOdkxmemRZVGxvMDZaeFY5RQ?oc=5",
-      "source": "PA Environment Digest Blog",
-      "source_id": "gn_good_environment_news",
-      "source_site": "https://news.google.com/",
-      "category": "positive",
-      "scope": "global",
-      "summary": "Master Watershed Steward Ed Hawkey Outreach Initiative In Bucks County Fuels Restoration Efforts PA Environment Digest Blog",
-      "author": "",
-      "image": "",
-      "published": "2026-11-17T08:00:00+00:00",
-      "published_ts": 1794902400,
-      "local": false,
-      "tags": [],
-      "score": 9.38,
-      "raw_score": 21.5,
-      "matched": {
-        "water": [
-          "watershed"
-        ],
-        "positive": [
-          "restoration"
+        "rainwater": [
+          "rainwater"
         ]
       }
     },
@@ -790,7 +945,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 8.99,
+      "score": 8.66,
       "raw_score": 13.6,
       "matched": {
         "water": [
@@ -815,7 +970,7 @@
       "published_ts": 1795022698,
       "local": false,
       "tags": [],
-      "score": 8.55,
+      "score": 8.23,
       "raw_score": 17.8,
       "matched": {
         "water": [
@@ -843,7 +998,7 @@
       "published_ts": 1794917520,
       "local": false,
       "tags": [],
-      "score": 8.52,
+      "score": 8.2,
       "raw_score": 19.3,
       "matched": {
         "water": [
@@ -871,7 +1026,7 @@
       "published_ts": 1795806008,
       "local": false,
       "tags": [],
-      "score": 7.83,
+      "score": 7.54,
       "raw_score": 8.7,
       "matched": {
         "water": [
@@ -899,7 +1054,7 @@
       "published_ts": 1795458916,
       "local": false,
       "tags": [],
-      "score": 7.77,
+      "score": 7.48,
       "raw_score": 11.4,
       "matched": {
         "water": [
@@ -929,7 +1084,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 7.09,
+      "score": 6.82,
       "raw_score": 13.2,
       "matched": {
         "water": [
@@ -956,7 +1111,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 7.09,
+      "score": 6.82,
       "raw_score": 13.2,
       "matched": {
         "water": [
@@ -981,7 +1136,7 @@
       "published_ts": 1795804808,
       "local": false,
       "tags": [],
-      "score": 6.93,
+      "score": 6.67,
       "raw_score": 7.7,
       "matched": {
         "water": [
@@ -1011,7 +1166,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 6.09,
+      "score": 5.86,
       "raw_score": 17.6,
       "matched": {
         "water": [
@@ -1040,7 +1195,7 @@
       "published_ts": 1795645449,
       "local": false,
       "tags": [],
-      "score": 5.86,
+      "score": 5.64,
       "raw_score": 7.4,
       "matched": {
         "water": [
@@ -1067,7 +1222,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 5.68,
+      "score": 5.47,
       "raw_score": 17.2,
       "matched": {
         "water": [
@@ -1097,41 +1252,11 @@
       "tags": [
         "hill-country"
       ],
-      "score": 5.52,
+      "score": 5.32,
       "raw_score": 17.6,
       "matched": {
         "water": [
           "drought"
-        ],
-        "region": [
-          "texas"
-        ]
-      }
-    },
-    {
-      "id": "gn_community_impact:639ba0addf",
-      "title": "North Texas Municipal Water District celebrates 75 years of serving the region",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTlZuZnJKaHZrOEpkRW9lNFZxSDUyNnE1N2hGaHFKVElTcElSdVBlSUI1SEFfRmZXZjl5RmRPQnhOWnQwZ2dnazhHd2puX1E0VzV3MVNaUlEwSWpQdzUxYzM5MDJRc0xBMVZKc3hRT2w2NnBwZkZ1YXBtT280OFRFZjZVVzVxdDJwTXRJcENYbkhmck9mVUVXRHFNR0lCYWlrd1c1eHhQRjVKUTRmUEFEbGZrTFBNejRtYlJzRU9Dcw?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTlZuZnJKaHZrOEpkRW9lNFZxSDUyNnE1N2hGaHFKVElTcElSdVBlSUI1SEFfRmZXZjl5RmRPQnhOWnQwZ2dnazhHd2puX1E0VzV3MVNaUlEwSWpQdzUxYzM5MDJRc0xBMVZKc3hRT2w2NnBwZkZ1YXBtT280OFRFZjZVVzVxdDJwTXRJcENYbkhmck9mVUVXRHFNR0lCYWlrd1c1eHhQRjVKUTRmUEFEbGZrTFBNejRtYlJzRU9Dcw?oc=5",
-      "source": "Community Impact Newspaper",
-      "source_id": "gn_community_impact",
-      "source_site": "https://communityimpact.com/",
-      "category": "local",
-      "scope": "local",
-      "summary": "",
-      "author": "",
-      "image": "",
-      "published": "2026-11-12T08:00:00+00:00",
-      "published_ts": 1794470400,
-      "local": true,
-      "tags": [
-        "hill-country"
-      ],
-      "score": 5.3,
-      "raw_score": 17.2,
-      "matched": {
-        "water": [
-          "water district"
         ],
         "region": [
           "texas"
@@ -1155,7 +1280,7 @@
       "published_ts": 1794750805,
       "local": false,
       "tags": [],
-      "score": 4.25,
+      "score": 4.09,
       "raw_score": 11.0,
       "matched": {
         "water": [
@@ -1184,7 +1309,7 @@
       "published_ts": 1794482820,
       "local": false,
       "tags": [],
-      "score": 3.49,
+      "score": 3.36,
       "raw_score": 11.2,
       "matched": {
         "positive": [
@@ -1210,7 +1335,7 @@
       "published_ts": 1795633238,
       "local": false,
       "tags": [],
-      "score": 3.29,
+      "score": 3.17,
       "raw_score": 4.2,
       "matched": {
         "water": [
@@ -1246,7 +1371,7 @@
       "tags": [
         "research"
       ],
-      "score": 3.21,
+      "score": 3.09,
       "raw_score": 9.4,
       "matched": {
         "water": [
@@ -1275,7 +1400,7 @@
       "published_ts": 1794556812,
       "local": false,
       "tags": [],
-      "score": 3.14,
+      "score": 3.02,
       "raw_score": 9.5,
       "matched": {
         "positive": [
@@ -1302,7 +1427,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 3.01,
+      "score": 2.9,
       "raw_score": 29.7,
       "matched": {
         "water": [
@@ -1336,7 +1461,7 @@
         "rainwater",
         "hill-country"
       ],
-      "score": 2.46,
+      "score": 2.37,
       "raw_score": 52.0,
       "matched": {
         "rainwater": [
@@ -1350,36 +1475,6 @@
         ],
         "region": [
           "texas"
-        ]
-      }
-    },
-    {
-      "id": "gn_hays_blanco:3a1dfbcfe2",
-      "title": "Candidates for Hays County judge focus on water conservation, improving roads in appeals to voters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRkNTcVRQRjJuWnNsQjlNdkRJTFlWNzVXbGtrNDhpdWJvM0pISmRBYXprTWhsLXBHY19fYjZfSTBHaTdhSkkzZDFzeUZlTFF4Z3FGb3hqT3NybEtZZlp1RGFtUEpTX3NZZExyS1ZzVmZva0ZaRVRGNnNxUk15bF9JVzFRX1dxam1saWI1WkwzRldDTTdQS09LT2NNSU9rYTc5b3U5U0gxbHk?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRkNTcVRQRjJuWnNsQjlNdkRJTFlWNzVXbGtrNDhpdWJvM0pISmRBYXprTWhsLXBHY19fYjZfSTBHaTdhSkkzZDFzeUZlTFF4Z3FGb3hqT3NybEtZZlp1RGFtUEpTX3NZZExyS1ZzVmZva0ZaRVRGNnNxUk15bF9JVzFRX1dxam1saWI1WkwzRldDTTdQS09LT2NNSU9rYTc5b3U5U0gxbHk?oc=5",
-      "source": "KUT",
-      "source_id": "gn_hays_blanco",
-      "source_site": "https://news.google.com/",
-      "category": "local",
-      "scope": "local",
-      "summary": "",
-      "author": "",
-      "image": "",
-      "published": "2026-10-26T07:00:00+00:00",
-      "published_ts": 1792998000,
-      "local": true,
-      "tags": [
-        "hill-country"
-      ],
-      "score": 2.45,
-      "raw_score": 25.9,
-      "matched": {
-        "water": [
-          "water conservation"
-        ],
-        "local": [
-          "hays county"
         ]
       }
     },
@@ -1402,7 +1497,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 1.86,
+      "score": 1.79,
       "raw_score": 25.9,
       "matched": {
         "water": [
@@ -1432,7 +1527,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 1.73,
+      "score": 1.67,
       "raw_score": 25.9,
       "matched": {
         "water": [
@@ -1440,6 +1535,65 @@
         ],
         "local": [
           "driftwood"
+        ]
+      }
+    },
+    {
+      "id": "gn_texas_water_policy:00ec81a279",
+      "title": "TCEQ Responds to Public Concerns about Using Treated Oil and Gas Wastewater on Land",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLUNyRjJsTVpKeVJCNUppYnZoSEZLRTVSUVduVUUwRFVvOWpMVGxfU3U0U0VaUkIycmJDOEZsSFpmOWVLUGRIT2Q5alV5Z1kzUUVKZm5kdVJTbUhadGNxNEdVb2tNMHB6VjNXYnpQYm5nUEMzNS1PTWcyUVFZd2I0dWlsaU9PWmFsVDF6ai1jT0xHRUpReDZDWjRIVldfbWtkR0RjWFh3Tm16YXBVa0NVbHJ1Rnh2QzlldDNvN1JHOV8?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLUNyRjJsTVpKeVJCNUppYnZoSEZLRTVSUVduVUUwRFVvOWpMVGxfU3U0U0VaUkIycmJDOEZsSFpmOWVLUGRIT2Q5alV5Z1kzUUVKZm5kdVJTbUhadGNxNEdVb2tNMHB6VjNXYnpQYm5nUEMzNS1PTWcyUVFZd2I0dWlsaU9PWmFsVDF6ai1jT0xHRUpReDZDWjRIVldfbWtkR0RjWFh3Tm16YXBVa0NVbHJ1Rnh2QzlldDNvN1JHOV8?oc=5",
+      "source": "Sierra Club",
+      "source_id": "gn_texas_water_policy",
+      "source_site": "https://news.google.com/",
+      "category": "policy",
+      "scope": "state",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-10-22T07:00:00+00:00",
+      "published_ts": 1792652400,
+      "local": false,
+      "tags": [],
+      "score": 1.64,
+      "raw_score": 23.8,
+      "matched": {
+        "water": [
+          "wastewater"
+        ],
+        "policy": [
+          "tceq"
+        ],
+        "region": [
+          "tceq"
+        ]
+      }
+    },
+    {
+      "id": "gn_epa_water:4dd76e1e73",
+      "title": "Amid Iowa’s Water Crisis, Factory Farms Get a Pass on Environmental Permitting",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbzB1Vkx2NnFjSmpyelRIekRZLVZSclZZemJzb2tEUGVWNUpXSXdxb05wWE1zZ2FKSnpjTE56MjZGcEtlT1lYdDYxVTBDdGZ1UFZ3aGF6cnNUVDYtem5qVGViLTY3eGNXbXBHMDdXOVd5STdnc2VjMEFoVWE4dFI5blp5d0VOc1ZjUS1oV3BDYw?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbzB1Vkx2NnFjSmpyelRIekRZLVZSclZZemJzb2tEUGVWNUpXSXdxb05wWE1zZ2FKSnpjTE56MjZGcEtlT1lYdDYxVTBDdGZ1UFZ3aGF6cnNUVDYtem5qVGViLTY3eGNXbXBHMDdXOVd5STdnc2VjMEFoVWE4dFI5blp5d0VOc1ZjUS1oV3BDYw?oc=5",
+      "source": "Inside Climate News",
+      "source_id": "gn_epa_water",
+      "source_site": "https://www.epa.gov/newsreleases",
+      "category": "policy",
+      "scope": "national",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-10-25T07:00:00+00:00",
+      "published_ts": 1792911600,
+      "local": false,
+      "tags": [],
+      "score": 1.64,
+      "raw_score": 19.3,
+      "matched": {
+        "water": [
+          "water crisis"
+        ],
+        "policy": [
+          "permitting"
         ]
       }
     },
@@ -1460,7 +1614,7 @@
       "published_ts": 1794052800,
       "local": false,
       "tags": [],
-      "score": 1.63,
+      "score": 1.57,
       "raw_score": 7.4,
       "matched": {
         "water": [
@@ -1472,96 +1626,57 @@
       }
     },
     {
-      "id": "gn_epa_water:0cc07d988f",
-      "title": "EPA could be vastly under-reporting PFAS levels in drinking water, study finds",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFAtNExiXzNSTVJUbFlqNy1xWHJibTc4ZlBDTE0yLXh5SllUZ3ZodzYwU1NGbG44Y1JBUUk5NXkwd3ZWUFFFQU03S19ONTMwcTR3MkxKUHZIQUl3NWRaSEFYUV9SdUN5bDRzWHRRN3o4eUd1d253ajEtZlFReHczV2JBTTJyc1Q1U0xtX2pJbGhWLW9sa2JyVEtmdmxURDVIRXNFV2JxSVNJV0ptNUNmMEdTZw?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFAtNExiXzNSTVJUbFlqNy1xWHJibTc4ZlBDTE0yLXh5SllUZ3ZodzYwU1NGbG44Y1JBUUk5NXkwd3ZWUFFFQU03S19ONTMwcTR3MkxKUHZIQUl3NWRaSEFYUV9SdUN5bDRzWHRRN3o4eUd1d253ajEtZlFReHczV2JBTTJyc1Q1U0xtX2pJbGhWLW9sa2JyVEtmdmxURDVIRXNFV2JxSVNJV0ptNUNmMEdTZw?oc=5",
-      "source": "The New Lede",
+      "id": "gn_epa_water:5bed89a4f5",
+      "title": "Regulated Drinking Water Contaminants and Contaminants of Emerging Concern",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPczgyMWFnTlVNRFNWLVU3ZW1YLVNGSnVEb2dPZjkzUURyZnhza18yd1kwSU0zM1M3Q3J6YVhGMnl1RjFTZk9zY1pFWDE4LWtBQk5FcjIxUjg2cmNTQjc2NGlwMjg1WG1DT1MzS0ZjMlJpX2d6ZFZESHhEYkFyOVVoZno3elBBOEZqbGZ2eFFlblp6ckJHUklCOS1UWlp1dVhRZy1tb094UWplY0xfLWV4dURMbE56VzBmSm1lVw?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPczgyMWFnTlVNRFNWLVU3ZW1YLVNGSnVEb2dPZjkzUURyZnhza18yd1kwSU0zM1M3Q3J6YVhGMnl1RjFTZk9zY1pFWDE4LWtBQk5FcjIxUjg2cmNTQjc2NGlwMjg1WG1DT1MzS0ZjMlJpX2d6ZFZESHhEYkFyOVVoZno3elBBOEZqbGZ2eFFlblp6ckJHUklCOS1UWlp1dVhRZy1tb094UWplY0xfLWV4dURMbE56VzBmSm1lVw?oc=5",
+      "source": "Florida Department of Environmental Protection (.gov)",
       "source_id": "gn_epa_water",
       "source_site": "https://www.epa.gov/newsreleases",
       "category": "policy",
       "scope": "national",
-      "summary": "",
+      "summary": "Regulated Drinking Water Contaminants and Contaminants of Emerging Concern Florida Department of Environmental Protection (.gov)",
       "author": "",
       "image": "",
-      "published": "2026-10-23T07:00:00+00:00",
-      "published_ts": 1792738800,
+      "published": "2026-10-27T07:00:00+00:00",
+      "published_ts": 1793084400,
       "local": false,
-      "tags": [
-        "research"
-      ],
-      "score": 1.48,
-      "raw_score": 19.3,
+      "tags": [],
+      "score": 1.3,
+      "raw_score": 13.3,
       "matched": {
         "water": [
           "drinking water"
-        ],
-        "policy": [
-          "epa"
-        ],
-        "research": [
-          "study"
         ]
       }
     },
     {
-      "id": "gn_epa_water:86c73cb782",
-      "title": "EPA’s Zeldin touts PFAS research ahead of 2029 water utility deadline",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV1hMRVg2T0ZWWUZRdW1mak9pMVJmZG0zUHVOTHkydGFPM1U4TE1hMl9UaHlDQXgyMDVXb3JCNks4X1RXM04tbWhPX2lCVEdJUFZWQ3BoT1lJTHM2aUd2U0hrS1FmdVRGUTJPenh0Q2dneG1oWVpJSmI3Sk85elNEMnBSNmlTS3I2aVRoSGk2T2NTMWV0cnJPcDhIdUc5WEE?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOV1hMRVg2T0ZWWUZRdW1mak9pMVJmZG0zUHVOTHkydGFPM1U4TE1hMl9UaHlDQXgyMDVXb3JCNks4X1RXM04tbWhPX2lCVEdJUFZWQ3BoT1lJTHM2aUd2U0hrS1FmdVRGUTJPenh0Q2dneG1oWVpJSmI3Sk85elNEMnBSNmlTS3I2aVRoSGk2T2NTMWV0cnJPcDhIdUc5WEE?oc=5",
-      "source": "Waste Dive",
-      "source_id": "gn_epa_water",
-      "source_site": "https://www.epa.gov/newsreleases",
-      "category": "policy",
-      "scope": "national",
+      "id": "gn_aquifers:7eb90ae1d8",
+      "title": "Counties race to regulate groundwater as data centers and water demand surge",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRXZvNkpZakFnUUIybHF4MEx1OGIxRzhiOTFiOENGWVFPTlJFTWxVRlMyV2VtZjVaSjEyb0FiN2xOWXFycWl3VTkzdmVYNEE2ZlZFUlRWOFVzdVhfLXRFaThRYjkwR183ZW5CTWQzVXNFNVktaWJ1cEt0VGszbTZWXzRSaGhBUkNhZTJKWWhJUkE?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRXZvNkpZakFnUUIybHF4MEx1OGIxRzhiOTFiOENGWVFPTlJFTWxVRlMyV2VtZjVaSjEyb0FiN2xOWXFycWl3VTkzdmVYNEE2ZlZFUlRWOFVzdVhfLXRFaThRYjkwR183ZW5CTWQzVXNFNVktaWJ1cEt0VGszbTZWXzRSaGhBUkNhZTJKWWhJUkE?oc=5",
+      "source": "Houston Chronicle",
+      "source_id": "gn_aquifers",
+      "source_site": "https://news.google.com/",
+      "category": "local",
+      "scope": "local",
       "summary": "",
       "author": "",
       "image": "",
-      "published": "2026-10-16T07:00:00+00:00",
-      "published_ts": 1792134000,
-      "local": false,
+      "published": "2026-10-22T07:00:00+00:00",
+      "published_ts": 1792652400,
+      "local": true,
       "tags": [
-        "research"
+        "hill-country"
       ],
-      "score": 0.91,
-      "raw_score": 19.3,
+      "score": 0.95,
+      "raw_score": 13.7,
       "matched": {
         "water": [
-          "water utility"
+          "groundwater"
         ],
-        "policy": [
-          "epa"
-        ],
-        "research": [
-          "research"
-        ]
-      }
-    },
-    {
-      "id": "gn_epa_water:e14498b31d",
-      "title": "Michigan engineer who helped expose Flint Water Crisis files for injunction to block EPA policy",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVFJhRzFab3RnbTQxRTN5dG9xX3lHcDVhelNLaDdwV3M5WlE1N3Z0RGllWGFzYW92UTVkb2F4bC1VcWx3V0R2MXdyMklCRzQwVHltUm9qNVFYbk9FM3QyNHlXSzF6T3Y3MVpzMzdMYkJqUk05V3NZWmJQbUg3T18tcEdrcGZ2LVlzZWpOQnpmQlFBb1RQWVYwbWZzVHVUODFtSkt3M3ZXMGtFbDY1bnEyckllZ3JWWmNYZDhzRENQbU1XdkRRMTJqbnhVbjlIZlZt?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVFJhRzFab3RnbTQxRTN5dG9xX3lHcDVhelNLaDdwV3M5WlE1N3Z0RGllWGFzYW92UTVkb2F4bC1VcWx3V0R2MXdyMklCRzQwVHltUm9qNVFYbk9FM3QyNHlXSzF6T3Y3MVpzMzdMYkJqUk05V3NZWmJQbUg3T18tcEdrcGZ2LVlzZWpOQnpmQlFBb1RQWVYwbWZzVHVUODFtSkt3M3ZXMGtFbDY1bnEyckllZ3JWWmNYZDhzRENQbU1XdkRRMTJqbnhVbjlIZlZt?oc=5",
-      "source": "Michigan Advance",
-      "source_id": "gn_epa_water",
-      "source_site": "https://www.epa.gov/newsreleases",
-      "category": "policy",
-      "scope": "national",
-      "summary": "",
-      "author": "",
-      "image": "",
-      "published": "2026-10-16T07:00:00+00:00",
-      "published_ts": 1792134000,
-      "local": false,
-      "tags": [],
-      "score": 0.91,
-      "raw_score": 19.3,
-      "matched": {
-        "water": [
-          "water crisis"
-        ],
-        "policy": [
-          "epa"
+        "positive": [
+          "surge"
         ]
       }
     },
@@ -1582,7 +1697,7 @@
       "published_ts": 1793271720,
       "local": false,
       "tags": [],
-      "score": 0.85,
+      "score": 0.82,
       "raw_score": 7.2,
       "matched": {
         "water": [
@@ -1610,7 +1725,7 @@
       "published_ts": 1792236828,
       "local": false,
       "tags": [],
-      "score": 0.77,
+      "score": 0.74,
       "raw_score": 15.0,
       "matched": {
         "water": [
@@ -1639,7 +1754,7 @@
       "published_ts": 1793871660,
       "local": false,
       "tags": [],
-      "score": 0.61,
+      "score": 0.59,
       "raw_score": 3.2,
       "matched": {
         "water": [
@@ -1664,7 +1779,7 @@
       "published_ts": 1792415358,
       "local": false,
       "tags": [],
-      "score": 0.53,
+      "score": 0.51,
       "raw_score": 9.0,
       "matched": {
         "water": [
@@ -1686,9 +1801,9 @@
       "scope": "local",
       "status": "ok",
       "http_status": 200,
-      "item_count": 32,
+      "item_count": 34,
       "error": null,
-      "ms": 325
+      "ms": 371
     },
     {
       "id": "gn_hays_blanco",
@@ -1699,9 +1814,9 @@
       "scope": "local",
       "status": "ok",
       "http_status": 200,
-      "item_count": 70,
+      "item_count": 33,
       "error": null,
-      "ms": 431
+      "ms": 402
     },
     {
       "id": "gn_aquifers",
@@ -1714,7 +1829,7 @@
       "http_status": 200,
       "item_count": 10,
       "error": null,
-      "ms": 280
+      "ms": 309
     },
     {
       "id": "gn_ctx_drought",
@@ -1725,9 +1840,9 @@
       "scope": "local",
       "status": "ok",
       "http_status": 200,
-      "item_count": 63,
+      "item_count": 64,
       "error": null,
-      "ms": 381
+      "ms": 424
     },
     {
       "id": "gn_texas_tribune_water",
@@ -1738,9 +1853,9 @@
       "scope": "state",
       "status": "ok",
       "http_status": 200,
-      "item_count": 55,
+      "item_count": 60,
       "error": null,
-      "ms": 317
+      "ms": 337
     },
     {
       "id": "austin_monitor",
@@ -1753,7 +1868,7 @@
       "http_status": 200,
       "item_count": 12,
       "error": null,
-      "ms": 361
+      "ms": 173
     },
     {
       "id": "san_antonio_report",
@@ -1766,7 +1881,7 @@
       "http_status": 200,
       "item_count": 10,
       "error": null,
-      "ms": 305
+      "ms": 227
     },
     {
       "id": "gn_community_impact",
@@ -1779,7 +1894,7 @@
       "http_status": 200,
       "item_count": 100,
       "error": null,
-      "ms": 386
+      "ms": 393
     },
     {
       "id": "gn_rainwater_research",
@@ -1790,9 +1905,9 @@
       "scope": "global",
       "status": "ok",
       "http_status": 200,
-      "item_count": 25,
+      "item_count": 24,
       "error": null,
-      "ms": 257
+      "ms": 357
     },
     {
       "id": "gn_water_quality_research",
@@ -1803,9 +1918,9 @@
       "scope": "global",
       "status": "ok",
       "http_status": 200,
-      "item_count": 36,
+      "item_count": 38,
       "error": null,
-      "ms": 318
+      "ms": 395
     },
     {
       "id": "sciencedaily_water",
@@ -1818,7 +1933,7 @@
       "http_status": 200,
       "item_count": 60,
       "error": null,
-      "ms": 246
+      "ms": 200
     },
     {
       "id": "sciencedaily_drought",
@@ -1831,7 +1946,7 @@
       "http_status": 200,
       "item_count": 60,
       "error": null,
-      "ms": 351
+      "ms": 234
     },
     {
       "id": "phys_org_environment",
@@ -1844,7 +1959,7 @@
       "http_status": 200,
       "item_count": 30,
       "error": null,
-      "ms": 366
+      "ms": 287
     },
     {
       "id": "gn_rainwater_policy",
@@ -1855,9 +1970,9 @@
       "scope": "national",
       "status": "ok",
       "http_status": 200,
-      "item_count": 29,
+      "item_count": 51,
       "error": null,
-      "ms": 342
+      "ms": 509
     },
     {
       "id": "gn_texas_water_policy",
@@ -1868,9 +1983,9 @@
       "scope": "state",
       "status": "ok",
       "http_status": 200,
-      "item_count": 32,
+      "item_count": 72,
       "error": null,
-      "ms": 342
+      "ms": 425
     },
     {
       "id": "gn_water_rebates",
@@ -1883,7 +1998,7 @@
       "http_status": 200,
       "item_count": 9,
       "error": null,
-      "ms": 285
+      "ms": 352
     },
     {
       "id": "gn_epa_water",
@@ -1894,9 +2009,9 @@
       "scope": "national",
       "status": "ok",
       "http_status": 200,
-      "item_count": 49,
+      "item_count": 18,
       "error": null,
-      "ms": 399
+      "ms": 398
     },
     {
       "id": "circle_of_blue",
@@ -1909,7 +2024,7 @@
       "http_status": 200,
       "item_count": 12,
       "error": null,
-      "ms": 333
+      "ms": 414
     },
     {
       "id": "gn_good_environment_news",
@@ -1920,9 +2035,9 @@
       "scope": "global",
       "status": "ok",
       "http_status": 200,
-      "item_count": 100,
+      "item_count": 70,
       "error": null,
-      "ms": 553
+      "ms": 464
     },
     {
       "id": "reasons_to_be_cheerful",
@@ -1935,7 +2050,7 @@
       "http_status": 200,
       "item_count": 10,
       "error": null,
-      "ms": 112
+      "ms": 205
     },
     {
       "id": "anthropocene",
@@ -1948,7 +2063,7 @@
       "http_status": null,
       "item_count": 0,
       "error": "RemoteDisconnected: Remote end closed connection without response",
-      "ms": 4910
+      "ms": 5274
     },
     {
       "id": "yale_e360",
@@ -1961,7 +2076,7 @@
       "http_status": 200,
       "item_count": 100,
       "error": null,
-      "ms": 510
+      "ms": 164
     },
     {
       "id": "grist",
@@ -1974,22 +2089,22 @@
       "http_status": 200,
       "item_count": 20,
       "error": null,
-      "ms": 256
+      "ms": 286
     }
   ],
   "stats": {
     "feeds_total": 23,
     "feeds_ok": 22,
     "feeds_failed": 1,
-    "entries_seen": 924,
-    "candidates": 145,
-    "after_dedupe": 129,
-    "published": 56,
+    "entries_seen": 897,
+    "candidates": 138,
+    "after_dedupe": 126,
+    "published": 60,
     "rejected": {
       "score": 22,
-      "stale": 220,
+      "stale": 234,
       "blocked": 25,
-      "off_topic": 512
+      "off_topic": 478
     }
   }
 }
