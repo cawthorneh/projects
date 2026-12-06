@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T06:08:25.442Z",
+  "generated": "2026-12-06T15:52:59.119Z",
   "source": "https://hydromet.lcra.org/",
   "window": "48h = today so far plus the whole of the previous calendar day",
   "columns": {
@@ -14,12 +14,12 @@
       "id": "dripping_springs",
       "label": "Dripping Springs",
       "county": "Hays Co.",
-      "total48": 0,
-      "today": 0,
+      "total48": 0.02,
+      "today": 0.02,
       "yesterday": 0,
-      "h24": 0,
+      "h24": 0.02,
       "h1": 0,
-      "midnight": 0,
+      "midnight": 0.02,
       "gauges": [
         {
           "name": "Dripping Springs 8 W",
@@ -27,11 +27,11 @@
         },
         {
           "name": "Dripping Springs 4 NNE",
-          "today": 0
+          "today": 0.04
         },
         {
           "name": "Dripping Springs 5 SSW",
-          "today": 0
+          "today": 0.02
         }
       ],
       "matched": 3
@@ -40,20 +40,20 @@
       "id": "austin",
       "label": "Austin",
       "county": "Travis Co.",
-      "total48": 0,
-      "today": 0,
+      "total48": 0.04,
+      "today": 0.03,
       "yesterday": 0,
-      "h24": 0,
+      "h24": 0.03,
       "h1": 0,
-      "midnight": 0,
+      "midnight": 0.03,
       "gauges": [
         {
           "name": "Lake Austin at Quinlan Park",
-          "today": 0.01
+          "today": 0.03
         },
         {
           "name": "Lake Austin at Cortana Shores",
-          "today": 0
+          "today": 0.02
         },
         {
           "name": "Lake Austin at Bunny Run Farm",
@@ -61,7 +61,7 @@
         },
         {
           "name": "Bull Creek at Loop 360, Austin",
-          "today": 0
+          "today": 0.01
         },
         {
           "name": "Barton Creek at Loop 360, Austin",
@@ -69,15 +69,15 @@
         },
         {
           "name": "Colorado River at Austin",
-          "today": 0
+          "today": 0.07
         },
         {
           "name": "Walnut Creek at Webberville Road, Austin",
-          "today": 0
+          "today": 0.05
         },
         {
           "name": "Onion Creek at Hwy 183, Austin",
-          "today": 0
+          "today": 0.09
         }
       ],
       "matched": 8
@@ -86,40 +86,40 @@
       "id": "fredericksburg",
       "label": "Fredericksburg",
       "county": "Gillespie Co.",
-      "total48": 0,
-      "today": 0,
+      "total48": 0.13,
+      "today": 0.13,
       "yesterday": 0,
-      "h24": 0,
+      "h24": 0.13,
       "h1": 0,
-      "midnight": 0,
+      "midnight": 0.13,
       "gauges": [
         {
           "name": "Fredericksburg 12 NW",
-          "today": 0
+          "today": 0.15
         },
         {
           "name": "Fredericksburg 10 NNE",
-          "today": 0
+          "today": 0.12
         },
         {
           "name": "Fredericksburg 10 WSW",
-          "today": 0
+          "today": 0.1
         },
         {
           "name": "Fredericksburg 9 SW",
-          "today": 0
+          "today": 0.18
         },
         {
           "name": "Pedernales River near Fredericksburg",
-          "today": 0
+          "today": 0.11
         },
         {
           "name": "Fredericksburg 5 N",
-          "today": 0
+          "today": 0.13
         },
         {
           "name": "Fredericksburg 10 SSE",
-          "today": 0
+          "today": 0.09
         }
       ],
       "matched": 7
@@ -128,24 +128,24 @@
       "id": "johnson_city",
       "label": "Johnson City",
       "county": "Blanco Co.",
-      "total48": 0,
-      "today": 0,
+      "total48": 0.01,
+      "today": 0.01,
       "yesterday": 0,
-      "h24": 0,
+      "h24": 0.01,
       "h1": 0,
-      "midnight": 0,
+      "midnight": 0.01,
       "gauges": [
         {
           "name": "North Grape Creek near Johnson City",
-          "today": 0
+          "today": 0.03
         },
         {
           "name": "Johnson City 10 NNW",
-          "today": 0
+          "today": 0.02
         },
         {
           "name": "Johnson City 4 NNW",
-          "today": 0
+          "today": 0.02
         },
         {
           "name": "Johnson City 5 SSW",
@@ -153,7 +153,7 @@
         },
         {
           "name": "Pedernales River near Johnson City",
-          "today": 0
+          "today": 0.01
         },
         {
           "name": "Miller Creek near Johnson City",
@@ -165,7 +165,7 @@
         },
         {
           "name": "Johnson City 9 NNE",
-          "today": 0
+          "today": 0.01
         }
       ],
       "matched": 8
@@ -205,7 +205,7 @@
       "12/03/2026",
       "12/02/2026",
       "Since 12/02/2026",
-      "Five Day Rain (in) Report Date: 2026-12-06 00:01"
+      "Five Day Rain (in) Report Date: 2026-12-06 09:46"
     ],
     "intradayHeaders": [
       "Site",
@@ -216,10 +216,10 @@
       "6 Hour",
       "24 Hour",
       "Since Midnight",
-      "Rainfall (in) Report Date: 2026-12-06 00:01"
+      "Rainfall (in) Report Date: 2026-12-06 09:46"
     ],
-    "fiveDayRows": 246,
-    "intradayRows": 246,
+    "fiveDayRows": 245,
+    "intradayRows": 245,
     "datedColumns": [
       "12/05/2026",
       "12/04/2026",
