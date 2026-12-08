@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-07T15:58:28.428Z",
+  "generated": "2026-12-08T16:17:23.289Z",
   "source": "https://hydromet.lcra.org/",
   "window": "48h = today so far plus the whole of the previous calendar day",
   "columns": {
     "today": "today",
-    "yesterday": "12/06/2026",
+    "yesterday": "12/07/2026",
     "h24": "24 hour",
     "h1": "1 hour",
     "midnight": "since midnight"
@@ -14,9 +14,9 @@
       "id": "dripping_springs",
       "label": "Dripping Springs",
       "county": "Hays Co.",
-      "total48": 0.02,
+      "total48": 0,
       "today": 0,
-      "yesterday": 0.02,
+      "yesterday": 0,
       "h24": 0,
       "h1": 0,
       "midnight": 0,
@@ -27,7 +27,7 @@
         },
         {
           "name": "Dripping Springs 4 NNE",
-          "today": 0
+          "today": 0.01
         },
         {
           "name": "Dripping Springs 5 SSW",
@@ -40,9 +40,9 @@
       "id": "austin",
       "label": "Austin",
       "county": "Travis Co.",
-      "total48": 0.04,
+      "total48": 0,
       "today": 0,
-      "yesterday": 0.04,
+      "yesterday": 0,
       "h24": 0,
       "h1": 0,
       "midnight": 0,
@@ -69,7 +69,7 @@
         },
         {
           "name": "Colorado River at Austin",
-          "today": 0
+          "today": 0.01
         },
         {
           "name": "Walnut Creek at Webberville Road, Austin",
@@ -86,9 +86,9 @@
       "id": "fredericksburg",
       "label": "Fredericksburg",
       "county": "Gillespie Co.",
-      "total48": 0.13,
+      "total48": 0,
       "today": 0,
-      "yesterday": 0.13,
+      "yesterday": 0,
       "h24": 0,
       "h1": 0,
       "midnight": 0,
@@ -111,7 +111,7 @@
         },
         {
           "name": "Pedernales River near Fredericksburg",
-          "today": 0
+          "today": 0.01
         },
         {
           "name": "Fredericksburg 5 N",
@@ -128,16 +128,16 @@
       "id": "johnson_city",
       "label": "Johnson City",
       "county": "Blanco Co.",
-      "total48": 0.01,
+      "total48": 0,
       "today": 0,
-      "yesterday": 0.01,
+      "yesterday": 0,
       "h24": 0,
       "h1": 0,
       "midnight": 0,
       "gauges": [
         {
           "name": "North Grape Creek near Johnson City",
-          "today": 0
+          "today": 0.01
         },
         {
           "name": "Johnson City 10 NNW",
@@ -200,12 +200,12 @@
       "Basin",
       "Today",
       "Last24",
+      "12/07/2026",
       "12/06/2026",
       "12/05/2026",
       "12/04/2026",
-      "12/03/2026",
-      "Since 12/03/2026",
-      "Five Day Rain (in) Report Date: 2026-12-07 09:46"
+      "Since 12/04/2026",
+      "Five Day Rain (in) Report Date: 2026-12-08 10:01"
     ],
     "intradayHeaders": [
       "Site",
@@ -216,15 +216,15 @@
       "6 Hour",
       "24 Hour",
       "Since Midnight",
-      "Rainfall (in) Report Date: 2026-12-07 09:46"
+      "Rainfall (in) Report Date: 2026-12-08 10:01"
     ],
-    "fiveDayRows": 245,
-    "intradayRows": 245,
+    "fiveDayRows": 246,
+    "intradayRows": 246,
     "datedColumns": [
+      "12/07/2026",
       "12/06/2026",
       "12/05/2026",
-      "12/04/2026",
-      "12/03/2026"
+      "12/04/2026"
     ]
   }
 }
