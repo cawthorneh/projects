@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-14T16:06:47.506Z",
+  "generated": "2026-12-15T12:55:26.185Z",
   "source": "https://hydromet.lcra.org/",
   "window": "48h = today so far plus the whole of the previous calendar day",
   "columns": {
     "today": "today",
-    "yesterday": "12/13/2026",
+    "yesterday": "12/14/2026",
     "h24": "24 hour",
     "h1": "1 hour",
     "midnight": "since midnight"
@@ -40,10 +40,10 @@
       "id": "austin",
       "label": "Austin",
       "county": "Travis Co.",
-      "total48": 0.24,
+      "total48": 0,
       "today": 0,
-      "yesterday": 0.24,
-      "h24": 0.24,
+      "yesterday": 0,
+      "h24": 0,
       "h1": 0,
       "midnight": 0,
       "gauges": [
@@ -200,12 +200,12 @@
       "Basin",
       "Today",
       "Last24",
+      "12/14/2026",
       "12/13/2026",
       "12/12/2026",
       "12/11/2026",
-      "12/10/2026",
-      "Since 12/10/2026",
-      "Five Day Rain (in) Report Date: 2026-12-14 10:01"
+      "Since 12/11/2026",
+      "Five Day Rain (in) Report Date: 2026-12-15 06:46"
     ],
     "intradayHeaders": [
       "Site",
@@ -216,15 +216,15 @@
       "6 Hour",
       "24 Hour",
       "Since Midnight",
-      "Rainfall (in) Report Date: 2026-12-14 10:01"
+      "Rainfall (in) Report Date: 2026-12-15 06:46"
     ],
     "fiveDayRows": 246,
-    "intradayRows": 246,
+    "intradayRows": 245,
     "datedColumns": [
+      "12/14/2026",
       "12/13/2026",
       "12/12/2026",
-      "12/11/2026",
-      "12/10/2026"
+      "12/11/2026"
     ]
   }
 }
