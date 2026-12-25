@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:49:35+00:00",
+  "generated_at": "2026-12-25T05:54:59+00:00",
   "window_days": 45,
   "categories": [
     {
@@ -7,14 +7,14 @@
       "label": "Local Water News",
       "short": "Local",
       "blurb": "Aquifers, drought status, and water supply across the Texas Hill Country.",
-      "count": 30
+      "count": 31
     },
     {
       "id": "research",
       "label": "Research",
       "short": "Research",
       "blurb": "New science on rainwater harvesting, water quality, and catchment.",
-      "count": 12
+      "count": 13
     },
     {
       "id": "policy",
@@ -32,8 +32,8 @@
     }
   ],
   "counts": {
-    "local": 30,
-    "research": 12,
+    "local": 31,
+    "research": 13,
     "policy": 16,
     "positive": 10
   },
@@ -57,7 +57,7 @@
       "tags": [
         "rainwater"
       ],
-      "score": 28.02,
+      "score": 27.45,
       "raw_score": 30.9,
       "matched": {
         "rainwater": [
@@ -90,7 +90,7 @@
       "tags": [
         "rainwater"
       ],
-      "score": 23.93,
+      "score": 23.45,
       "raw_score": 29.5,
       "matched": {
         "rainwater": [
@@ -117,7 +117,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 23.56,
+      "score": 23.08,
       "raw_score": 25.9,
       "matched": {
         "water": [
@@ -147,7 +147,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 20.67,
+      "score": 20.25,
       "raw_score": 25.7,
       "matched": {
         "water": [
@@ -176,7 +176,7 @@
       "published_ts": 1798093800,
       "local": false,
       "tags": [],
-      "score": 20.51,
+      "score": 20.09,
       "raw_score": 21.5,
       "matched": {
         "water": [
@@ -184,34 +184,6 @@
         ],
         "positive": [
           "restoration"
-        ]
-      }
-    },
-    {
-      "id": "gn_water_quality_research:740ebcb7e7",
-      "title": "NRRI joins U.S. Forest Service on forest water quality research",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdFRSdTNOWXZVSEJ6blJRNjNwUUFvU1dLWEd3dDc3T1ktME9ZaDRCOTAyX0tFYjJtVjVfMTg0WDQteHVZbGhWeG03Z0EyMlZYcXFTM0pMcllrdGduUEpTbndzSnZ6RlJIWVFBMmdKZlZpTjRLTEotYVBNcmZWdGNkTFZxVm9JZGxqaVRlMkNXWWNWN195bmMtT0pXXzZEU2Q3X25HSklETmtvdjNENDc2a1FHdVZkTDJlVVlWYm9fQUU5MWZHam5qVmRUYjVXT1FRbzhz?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdFRSdTNOWXZVSEJ6blJRNjNwUUFvU1dLWEd3dDc3T1ktME9ZaDRCOTAyX0tFYjJtVjVfMTg0WDQteHVZbGhWeG03Z0EyMlZYcXFTM0pMcllrdGduUEpTbndzSnZ6RlJIWVFBMmdKZlZpTjRLTEotYVBNcmZWdGNkTFZxVm9JZGxqaVRlMkNXWWNWN195bmMtT0pXXzZEU2Q3X25HSklETmtvdjNENDc2a1FHdVZkTDJlVVlWYm9fQUU5MWZHam5qVmRUYjVXT1FRbzhz?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "source_id": "gn_water_quality_research",
-      "source_site": "https://news.google.com/",
-      "category": "research",
-      "scope": "global",
-      "summary": "",
-      "author": "",
-      "image": "",
-      "published": "2026-12-23T11:10:17+00:00",
-      "published_ts": 1798024217,
-      "local": false,
-      "tags": [],
-      "score": 17.5,
-      "raw_score": 19.4,
-      "matched": {
-        "water": [
-          "water quality"
-        ],
-        "research": [
-          "research"
         ]
       }
     },
@@ -232,7 +204,7 @@
       "published_ts": 1798020900,
       "local": false,
       "tags": [],
-      "score": 17.37,
+      "score": 17.01,
       "raw_score": 19.3,
       "matched": {
         "water": [
@@ -262,7 +234,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 16.97,
+      "score": 16.62,
       "raw_score": 29.8,
       "matched": {
         "water": [
@@ -295,7 +267,7 @@
       "published_ts": 1797976380,
       "local": false,
       "tags": [],
-      "score": 15.45,
+      "score": 15.14,
       "raw_score": 17.8,
       "matched": {
         "water": [
@@ -323,7 +295,7 @@
       "published_ts": 1797599960,
       "local": false,
       "tags": [],
-      "score": 15.28,
+      "score": 14.97,
       "raw_score": 23.8,
       "matched": {
         "water": [
@@ -354,7 +326,7 @@
       "published_ts": 1797937200,
       "local": false,
       "tags": [],
-      "score": 14.98,
+      "score": 14.67,
       "raw_score": 17.8,
       "matched": {
         "water": [
@@ -366,12 +338,12 @@
       }
     },
     {
-      "id": "gn_water_quality_research:d0cabdeee7",
+      "id": "gn_rainwater_research:d0cabdeee7",
       "title": "Better way to capture rainwater for your garden",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORUk5VU50dGxmUGM5MFZFd3o5RmxmckZYRlRPSnY3VW9Xd0dtUlhTVXNEbXZEbVFPcHdhSnFqTkFzXzVteEhoeDgzWm1XTi02b3JBVUN4Z3V3NlgtTUVSSEJTdHRlNjhRSHVEblVfWkZXa0FFdy1JaVJqLURTZXg1TFBBeU5TMDlqZkxXNmMtVVRvNlBPSkpLQw?oc=5",
       "canonical": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORUk5VU50dGxmUGM5MFZFd3o5RmxmckZYRlRPSnY3VW9Xd0dtUlhTVXNEbXZEbVFPcHdhSnFqTkFzXzVteEhoeDgzWm1XTi02b3JBVUN4Z3V3NlgtTUVSSEJTdHRlNjhRSHVEblVfWkZXa0FFdy1JaVJqLURTZXg1TFBBeU5TMDlqZkxXNmMtVVRvNlBPSkpLQw?oc=5",
       "source": "Flinders University",
-      "source_id": "gn_water_quality_research",
+      "source_id": "gn_rainwater_research",
       "source_site": "https://news.google.com/",
       "category": "research",
       "scope": "global",
@@ -384,8 +356,8 @@
       "tags": [
         "rainwater"
       ],
-      "score": 13.68,
-      "raw_score": 35.4,
+      "score": 13.59,
+      "raw_score": 35.9,
       "matched": {
         "rainwater": [
           "rainwater"
@@ -414,7 +386,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 13.56,
+      "score": 13.28,
       "raw_score": 25.8,
       "matched": {
         "water": [
@@ -442,7 +414,7 @@
       "published_ts": 1797544580,
       "local": false,
       "tags": [],
-      "score": 13.2,
+      "score": 12.93,
       "raw_score": 21.5,
       "matched": {
         "water": [
@@ -470,7 +442,7 @@
       "published_ts": 1797375161,
       "local": false,
       "tags": [],
-      "score": 12.54,
+      "score": 12.29,
       "raw_score": 23.4,
       "matched": {
         "water": [
@@ -501,7 +473,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 12.31,
+      "score": 12.06,
       "raw_score": 17.2,
       "matched": {
         "water": [
@@ -529,7 +501,7 @@
       "published_ts": 1797527871,
       "local": false,
       "tags": [],
-      "score": 12.06,
+      "score": 11.81,
       "raw_score": 19.9,
       "matched": {
         "water": [
@@ -560,7 +532,7 @@
       "published_ts": 1797980962,
       "local": false,
       "tags": [],
-      "score": 11.76,
+      "score": 11.53,
       "raw_score": 13.5,
       "matched": {
         "positive": [
@@ -585,7 +557,7 @@
       "published_ts": 1797518880,
       "local": false,
       "tags": [],
-      "score": 11.67,
+      "score": 11.43,
       "raw_score": 19.4,
       "matched": {
         "water": [
@@ -613,7 +585,7 @@
       "published_ts": 1797960319,
       "local": false,
       "tags": [],
-      "score": 11.57,
+      "score": 11.34,
       "raw_score": 13.5,
       "matched": {
         "positive": [
@@ -638,7 +610,7 @@
       "published_ts": 1797954180,
       "local": false,
       "tags": [],
-      "score": 11.51,
+      "score": 11.28,
       "raw_score": 13.5,
       "matched": {
         "positive": [
@@ -666,7 +638,7 @@
         "rainwater",
         "hill-country"
       ],
-      "score": 11.5,
+      "score": 11.26,
       "raw_score": 48.0,
       "matched": {
         "rainwater": [
@@ -699,7 +671,7 @@
       "published_ts": 1797485520,
       "local": false,
       "tags": [],
-      "score": 11.36,
+      "score": 11.13,
       "raw_score": 19.4,
       "matched": {
         "water": [
@@ -727,7 +699,7 @@
       "published_ts": 1797368288,
       "local": false,
       "tags": [],
-      "score": 11.35,
+      "score": 11.12,
       "raw_score": 21.3,
       "matched": {
         "water": [
@@ -758,7 +730,7 @@
       "tags": [
         "research"
       ],
-      "score": 10.72,
+      "score": 10.5,
       "raw_score": 13.5,
       "matched": {
         "research": [
@@ -788,7 +760,7 @@
       "tags": [
         "policy"
       ],
-      "score": 10.68,
+      "score": 10.46,
       "raw_score": 20.8,
       "matched": {
         "water": [
@@ -819,11 +791,39 @@
       "published_ts": 1797340380,
       "local": false,
       "tags": [],
-      "score": 10.11,
+      "score": 9.91,
       "raw_score": 19.4,
       "matched": {
         "water": [
           "groundwater"
+        ],
+        "research": [
+          "study"
+        ]
+      }
+    },
+    {
+      "id": "gn_water_quality_research:12d1442695",
+      "title": "New study finds a growing drought risk in Nova Scotia",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13RmJ4V0FLclFyNmNzbW0zaWtwQzByUWVfSm5jVVpITWZvRURxWWFmQS1GUERhUGZGdzN5MVBIUFdzeUsyOTBGdDNtSVUyRjU3RmNXS0Y5ZWNGaTlKV3BsVnR4VkJkMnBEaEE2S0p3ZXpBczhiQXQyTjJWNWtiZw?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13RmJ4V0FLclFyNmNzbW0zaWtwQzByUWVfSm5jVVpITWZvRURxWWFmQS1GUERhUGZGdzN5MVBIUFdzeUsyOTBGdDNtSVUyRjU3RmNXS0Y5ZWNGaTlKV3BsVnR4VkJkMnBEaEE2S0p3ZXpBczhiQXQyTjJWNWtiZw?oc=5",
+      "source": "Yahoo News Canada",
+      "source_id": "gn_water_quality_research",
+      "source_site": "https://news.google.com/",
+      "category": "research",
+      "scope": "global",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-12-15T08:00:00+00:00",
+      "published_ts": 1797321600,
+      "local": false,
+      "tags": [],
+      "score": 9.76,
+      "raw_score": 19.4,
+      "matched": {
+        "water": [
+          "drought"
         ],
         "research": [
           "study"
@@ -849,12 +849,40 @@
       "tags": [
         "hill-country"
       ],
-      "score": 9.82,
+      "score": 9.62,
       "raw_score": 17.6,
       "matched": {
         "water": [
           "drought",
           "rainfall"
+        ]
+      }
+    },
+    {
+      "id": "gn_water_quality_research:e414ce4c21",
+      "title": "Poor ocean water quality at Santa Monica Pier caused by bird droppings, research finds",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNEdDemtYYmQ5TE1KY0R5WWtmSlhSY3M4YVV4QzdIQjBFWFcxc21EdDdfX0pVWHhTMDU2aHg1MUdmb0dDY0VpN25CekxDNUdERlJkSXkzZVFzNHczWHJrT3MyOWJ4M0lpR1dNTzZDUDFIMjlpQWFoRV9TY3liUFJJN19wSEdFbko1RFY3N0pyUjZYc2h1MjFPQTR3Z1VrTFU?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNEdDemtYYmQ5TE1KY0R5WWtmSlhSY3M4YVV4QzdIQjBFWFcxc21EdDdfX0pVWHhTMDU2aHg1MUdmb0dDY0VpN25CekxDNUdERlJkSXkzZVFzNHczWHJrT3MyOWJ4M0lpR1dNTzZDUDFIMjlpQWFoRV9TY3liUFJJN19wSEdFbko1RFY3N0pyUjZYc2h1MjFPQTR3Z1VrTFU?oc=5",
+      "source": "CBS News",
+      "source_id": "gn_water_quality_research",
+      "source_site": "https://news.google.com/",
+      "category": "research",
+      "scope": "global",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-12-15T02:38:00+00:00",
+      "published_ts": 1797302280,
+      "local": false,
+      "tags": [],
+      "score": 9.61,
+      "raw_score": 19.4,
+      "matched": {
+        "water": [
+          "water quality"
+        ],
+        "research": [
+          "research"
         ]
       }
     },
@@ -875,7 +903,7 @@
       "published_ts": 1797148800,
       "local": false,
       "tags": [],
-      "score": 9.74,
+      "score": 9.55,
       "raw_score": 21.8,
       "matched": {
         "water": [
@@ -907,7 +935,7 @@
         "hill-country",
         "policy"
       ],
-      "score": 7.76,
+      "score": 7.6,
       "raw_score": 16.2,
       "matched": {
         "water": [
@@ -915,6 +943,31 @@
         ],
         "policy": [
           "city council"
+        ]
+      }
+    },
+    {
+      "id": "gn_epa_water:9120e7ecee",
+      "title": "'Forever chemical' detected in Winnebago County drinking water",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44em9lcnZPR2laaFhHUThMUjhvbTlBX29Yb1B2c3oyMTRJNUp0REVpS05WS25LYjRJNm9CUGF6c3pBbzBEMERNTkpyNGlWR2pzUXh1NnpKTXoyTFhqckhielEzSHJTTmwyOHUzWDNn?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44em9lcnZPR2laaFhHUThMUjhvbTlBX29Yb1B2c3oyMTRJNUp0REVpS05WS25LYjRJNm9CUGF6c3pBbzBEMERNTkpyNGlWR2pzUXh1NnpKTXoyTFhqckhielEzSHJTTmwyOHUzWDNn?oc=5",
+      "source": "Belleville News-Democrat",
+      "source_id": "gn_epa_water",
+      "source_site": "https://www.epa.gov/newsreleases",
+      "category": "policy",
+      "scope": "national",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-12-16T15:57:10+00:00",
+      "published_ts": 1797436630,
+      "local": false,
+      "tags": [],
+      "score": 7.34,
+      "raw_score": 13.3,
+      "matched": {
+        "water": [
+          "drinking water"
         ]
       }
     },
@@ -937,7 +990,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 7.46,
+      "score": 7.31,
       "raw_score": 13.7,
       "matched": {
         "water": [
@@ -965,7 +1018,7 @@
         "hill-country",
         "policy"
       ],
-      "score": 7.19,
+      "score": 7.05,
       "raw_score": 20.7,
       "matched": {
         "water": [
@@ -999,39 +1052,11 @@
       "tags": [
         "hill-country"
       ],
-      "score": 7.12,
+      "score": 6.98,
       "raw_score": 13.6,
       "matched": {
         "water": [
           "drought"
-        ]
-      }
-    },
-    {
-      "id": "gn_texas_water_policy:316fbbd845",
-      "title": "Texas Advances Plan to Release Treated Oil Wastewater in Rivers",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejE4VFdyQWZIMHhnTEhqUzdJd0lISTNIWU4tVDZINXpjdGpMUkZONVEzaF9GZldRVlctaEpvRDBYOC0zQlN0aXY3X1VkM3dQQ2hkTU54MEs0R1FDM3FtdXQwc2x1Mk9iVkZwSm1pX01kT1pkX2JlVE5vV3d5Vy1jc1FNSkwtSjk2RDJzb19Ca0xTX2dqbGpELVgxMmtHRDBreksxOE9Qb3FQNXRNbUJ2aDVvMzI?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejE4VFdyQWZIMHhnTEhqUzdJd0lISTNIWU4tVDZINXpjdGpMUkZONVEzaF9GZldRVlctaEpvRDBYOC0zQlN0aXY3X1VkM3dQQ2hkTU54MEs0R1FDM3FtdXQwc2x1Mk9iVkZwSm1pX01kT1pkX2JlVE5vV3d5Vy1jc1FNSkwtSjk2RDJzb19Ca0xTX2dqbGpELVgxMmtHRDBreksxOE9Qb3FQNXRNbUJ2aDVvMzI?oc=5",
-      "source": "Bloomberg.com",
-      "source_id": "gn_texas_water_policy",
-      "source_site": "https://news.google.com/",
-      "category": "policy",
-      "scope": "state",
-      "summary": "",
-      "author": "",
-      "image": "",
-      "published": "2026-12-11T08:00:00+00:00",
-      "published_ts": 1796976000,
-      "local": false,
-      "tags": [],
-      "score": 6.93,
-      "raw_score": 17.8,
-      "matched": {
-        "water": [
-          "wastewater"
-        ],
-        "region": [
-          "texas"
         ]
       }
     },
@@ -1052,7 +1077,7 @@
       "published_ts": 1797321600,
       "local": false,
       "tags": [],
-      "score": 6.93,
+      "score": 6.79,
       "raw_score": 13.5,
       "matched": {
         "water": [
@@ -1077,7 +1102,7 @@
       "published_ts": 1797432440,
       "local": false,
       "tags": [],
-      "score": 6.45,
+      "score": 6.32,
       "raw_score": 11.5,
       "matched": {
         "water": [
@@ -1107,7 +1132,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 5.82,
+      "score": 5.7,
       "raw_score": 29.9,
       "matched": {
         "water": [
@@ -1138,7 +1163,7 @@
       "published_ts": 1796652918,
       "local": false,
       "tags": [],
-      "score": 5.8,
+      "score": 5.68,
       "raw_score": 19.3,
       "matched": {
         "water": [
@@ -1168,7 +1193,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 5.79,
+      "score": 5.67,
       "raw_score": 25.9,
       "matched": {
         "water": [
@@ -1199,7 +1224,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 5.79,
+      "score": 5.67,
       "raw_score": 25.9,
       "matched": {
         "water": [
@@ -1207,36 +1232,6 @@
         ],
         "local": [
           "dripping springs"
-        ]
-      }
-    },
-    {
-      "id": "gn_aquifers:6929e6d079",
-      "title": "Proposed groundwater district aims to shield East Texas water as metro areas continue to grow",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQUY4NERGYmtBMXVNNXJqb2F0Wm51ajhiaFkwUnJRR0ZXM3c0REMwMi11dHJ4YzFGMnU0Q1ZzRWV2S1lwTFRCUUQxcjZZWkJadFY0Q2tNN1Ryb2Jqck9pWm01YmdkbVNZR1AzckI4dUpLamlQVnV6ZUlwRkFlWlhPZjBjbHZJM2hYZDRoYUtuQjJhOEtoc3BuVzFFSQ?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQUY4NERGYmtBMXVNNXJqb2F0Wm51ajhiaFkwUnJRR0ZXM3c0REMwMi11dHJ4YzFGMnU0Q1ZzRWV2S1lwTFRCUUQxcjZZWkJadFY0Q2tNN1Ryb2Jqck9pWm01YmdkbVNZR1AzckI4dUpLamlQVnV6ZUlwRkFlWlhPZjBjbHZJM2hYZDRoYUtuQjJhOEtoc3BuVzFFSQ?oc=5",
-      "source": "Yahoo",
-      "source_id": "gn_aquifers",
-      "source_site": "https://news.google.com/",
-      "category": "local",
-      "scope": "local",
-      "summary": "",
-      "author": "",
-      "image": "",
-      "published": "2026-12-08T08:00:00+00:00",
-      "published_ts": 1796716800,
-      "local": true,
-      "tags": [
-        "hill-country"
-      ],
-      "score": 5.59,
-      "raw_score": 17.7,
-      "matched": {
-        "water": [
-          "groundwater"
-        ],
-        "region": [
-          "texas"
         ]
       }
     },
@@ -1259,7 +1254,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 5.33,
+      "score": 5.22,
       "raw_score": 13.7,
       "matched": {
         "water": [
@@ -1284,7 +1279,7 @@
       "published_ts": 1796630400,
       "local": false,
       "tags": [],
-      "score": 5.25,
+      "score": 5.14,
       "raw_score": 17.8,
       "matched": {
         "water": [
@@ -1292,33 +1287,6 @@
         ],
         "region": [
           "texas"
-        ]
-      }
-    },
-    {
-      "id": "gn_community_impact:ece9b754bf",
-      "title": "Round Rock uses ARPA funds to secure groundwater well",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVhCOGhaSFBMLS00aXA4UjktTmNXREZuWTdDdVVmZDBISmY3WmJBVlBJMjAxc2Q5TzVGRXczZFBvaER0NGMzMWNpNWgyV2tpTThQWTEtUWFNZ1VEZFE4WndwNlNfalAwSjdOMDdZeURqLWVIUUpaOVY0SDV5XzN0aERKMEFibkJJN2hxUnhJX1BZc2hObV94ZElWSXoyM1JYNnMwNjNrYw?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVhCOGhaSFBMLS00aXA4UjktTmNXREZuWTdDdVVmZDBISmY3WmJBVlBJMjAxc2Q5TzVGRXczZFBvaER0NGMzMWNpNWgyV2tpTThQWTEtUWFNZ1VEZFE4WndwNlNfalAwSjdOMDdZeURqLWVIUUpaOVY0SDV5XzN0aERKMEFibkJJN2hxUnhJX1BZc2hObV94ZElWSXoyM1JYNnMwNjNrYw?oc=5",
-      "source": "Community Impact Newspaper",
-      "source_id": "gn_community_impact",
-      "source_site": "https://communityimpact.com/",
-      "category": "local",
-      "scope": "local",
-      "summary": "",
-      "author": "",
-      "image": "",
-      "published": "2026-12-11T00:38:43+00:00",
-      "published_ts": 1796949523,
-      "local": true,
-      "tags": [
-        "hill-country"
-      ],
-      "score": 5.03,
-      "raw_score": 13.2,
-      "matched": {
-        "water": [
-          "groundwater"
         ]
       }
     },
@@ -1339,7 +1307,7 @@
       "published_ts": 1796198400,
       "local": false,
       "tags": [],
-      "score": 4.96,
+      "score": 4.86,
       "raw_score": 23.8,
       "matched": {
         "water": [
@@ -1350,6 +1318,64 @@
         ],
         "region": [
           "texas"
+        ]
+      }
+    },
+    {
+      "id": "gn_texas_water_policy:faeda7c23d",
+      "title": "Woodcreek wastewater expansion draws opposition at TCEQ meeting",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2FWVG8xMEktR3lfbUp2ZDNCUk41OGVONUFnd2FIRnRodTJXbnhFeFpkTHNPa3BidDVmdzJvYlpoMHNxSmhXdUZiYmF5STRkalVmb1FmSk9IYmFmd3BHMmVSVTVsWkRNQndVRDBjZGx4VjAtbXJ4YVFOdUdxd1BfanczN25PS2RBOWJ5S1VnRWdDTDVaY1Y4a3NSNGFlaTJfeGNrWGh3bkNvMTg?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc2FWVG8xMEktR3lfbUp2ZDNCUk41OGVONUFnd2FIRnRodTJXbnhFeFpkTHNPa3BidDVmdzJvYlpoMHNxSmhXdUZiYmF5STRkalVmb1FmSk9IYmFmd3BHMmVSVTVsWkRNQndVRDBjZGx4VjAtbXJ4YVFOdUdxd1BfanczN25PS2RBOWJ5S1VnRWdDTDVaY1Y4a3NSNGFlaTJfeGNrWGh3bkNvMTg?oc=5",
+      "source": "Hays Free Press",
+      "source_id": "gn_texas_water_policy",
+      "source_site": "https://news.google.com/",
+      "category": "policy",
+      "scope": "state",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-12-02T08:00:00+00:00",
+      "published_ts": 1796198400,
+      "local": false,
+      "tags": [],
+      "score": 4.86,
+      "raw_score": 23.8,
+      "matched": {
+        "water": [
+          "wastewater"
+        ],
+        "policy": [
+          "tceq"
+        ],
+        "region": [
+          "tceq"
+        ]
+      }
+    },
+    {
+      "id": "gn_community_impact:ece9b754bf",
+      "title": "Round Rock uses ARPA funds to secure groundwater well",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVhCOGhaSFBMLS00aXA4UjktTmNXREZuWTdDdVVmZDBISmY3WmJBVlBJMjAxc2Q5TzVGRXczZFBvaER0NGMzMWNpNWgyV2tpTThQWTEtUWFNZ1VEZFE4WndwNlNfalAwSjdOMDdZeURqLWVIUUpaOVY0SDV5XzN0aERKMEFibkJJN2hxUnhJX1BZc2hObV94ZElWSXoyM1JYNnMwNjNrYw?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVhCOGhaSFBMLS00aXA4UjktTmNXREZuWTdDdVVmZDBISmY3WmJBVlBJMjAxc2Q5TzVGRXczZFBvaER0NGMzMWNpNWgyV2tpTThQWTEtUWFNZ1VEZFE4WndwNlNfalAwSjdOMDdZeURqLWVIUUpaOVY0SDV5XzN0aERKMEFibkJJN2hxUnhJX1BZc2hObV94ZElWSXoyM1JYNnMwNjNrYw?oc=5",
+      "source": "Community Impact",
+      "source_id": "gn_community_impact",
+      "source_site": "https://communityimpact.com/",
+      "category": "local",
+      "scope": "local",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-12-10T08:00:00+00:00",
+      "published_ts": 1796889600,
+      "local": true,
+      "tags": [
+        "hill-country"
+      ],
+      "score": 4.7,
+      "raw_score": 13.2,
+      "matched": {
+        "water": [
+          "groundwater"
         ]
       }
     },
@@ -1370,7 +1396,7 @@
       "published_ts": 1798122008,
       "local": false,
       "tags": [],
-      "score": 4.59,
+      "score": 4.49,
       "raw_score": 4.7,
       "matched": {
         "water": [
@@ -1400,7 +1426,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 4.47,
+      "score": 4.38,
       "raw_score": 13.2,
       "matched": {
         "water": [
@@ -1425,7 +1451,7 @@
       "published_ts": 1796284800,
       "local": false,
       "tags": [],
-      "score": 4.31,
+      "score": 4.23,
       "raw_score": 19.3,
       "matched": {
         "water": [
@@ -1453,7 +1479,7 @@
       "published_ts": 1796284800,
       "local": false,
       "tags": [],
-      "score": 4.31,
+      "score": 4.23,
       "raw_score": 19.3,
       "matched": {
         "water": [
@@ -1483,7 +1509,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 4.17,
+      "score": 4.09,
       "raw_score": 13.2,
       "matched": {
         "water": [
@@ -1510,7 +1536,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 4.08,
+      "score": 3.99,
       "raw_score": 25.8,
       "matched": {
         "water": [
@@ -1541,7 +1567,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 3.06,
+      "score": 3.0,
       "raw_score": 13.7,
       "matched": {
         "water": [
@@ -1568,7 +1594,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 2.95,
+      "score": 2.89,
       "raw_score": 13.2,
       "matched": {
         "water": [
@@ -1595,7 +1621,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 2.9,
+      "score": 2.84,
       "raw_score": 29.8,
       "matched": {
         "water": [
@@ -1630,7 +1656,7 @@
       "published_ts": 1797931800,
       "local": false,
       "tags": [],
-      "score": 2.6,
+      "score": 2.54,
       "raw_score": 3.1,
       "matched": {
         "water": [
@@ -1655,7 +1681,7 @@
       "published_ts": 1797163179,
       "local": false,
       "tags": [],
-      "score": 2.49,
+      "score": 2.44,
       "raw_score": 5.5,
       "matched": {
         "water": [
@@ -1689,7 +1715,7 @@
       "tags": [
         "policy"
       ],
-      "score": 2.29,
+      "score": 2.24,
       "raw_score": 3.1,
       "matched": {
         "policy": [
@@ -1719,7 +1745,7 @@
       "tags": [
         "rainwater"
       ],
-      "score": 2.15,
+      "score": 2.11,
       "raw_score": 35.9,
       "matched": {
         "rainwater": [
@@ -1728,34 +1754,6 @@
         ],
         "research": [
           "university"
-        ]
-      }
-    },
-    {
-      "id": "gn_epa_water:1e358f3880",
-      "title": "Experts Urge EPA to Tackle Public Health Crisis of Nitrates in Drinking Water",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGJLTnFIYS1PS05zTEFMMFpCWTNTdnRNRTV3dFNUV1ZKaXduMkxyekI0NVBzb3FGNExVdzFyNE9seWRKczVEU3hRVnV2T1RZdi1POXVXN0pPNzBwY2dyczRYdl9McWRLTXoxRGdyNklFam1FSXRzbHVaazZfV0hYVTFDLTZXdzJRSTdUdDhPZDZZVkdLVTBLaUhab1p1bHRKVzliR0E4ekdlZ2FU?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGJLTnFIYS1PS05zTEFMMFpCWTNTdnRNRTV3dFNUV1ZKaXduMkxyekI0NVBzb3FGNExVdzFyNE9seWRKczVEU3hRVnV2T1RZdi1POXVXN0pPNzBwY2dyczRYdl9McWRLTXoxRGdyNklFam1FSXRzbHVaazZfV0hYVTFDLTZXdzJRSTdUdDhPZDZZVkdLVTBLaUhab1p1bHRKVzliR0E4ekdlZ2FU?oc=5",
-      "source": "Truthout",
-      "source_id": "gn_epa_water",
-      "source_site": "https://www.epa.gov/newsreleases",
-      "category": "policy",
-      "scope": "national",
-      "summary": "",
-      "author": "",
-      "image": "",
-      "published": "2026-11-22T08:00:00+00:00",
-      "published_ts": 1795334400,
-      "local": false,
-      "tags": [],
-      "score": 2.01,
-      "raw_score": 19.3,
-      "matched": {
-        "water": [
-          "drinking water"
-        ],
-        "policy": [
-          "epa"
         ]
       }
     },
@@ -1778,7 +1776,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 1.97,
+      "score": 1.93,
       "raw_score": 17.6,
       "matched": {
         "water": [
@@ -1789,6 +1787,40 @@
         ],
         "region": [
           "texas"
+        ]
+      }
+    },
+    {
+      "id": "gn_aquifers:6388921441",
+      "title": "Don’t Miss: Panhandle Groundwater Conservation District requests more water use and conservation effort details from Fermi America",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMEsybGxLRGZKV3FOR3hvODd2T1loZDhVQWNKNTkwWC12NGRfRUQ2dXVQTlY4UmFlZGFKZ3hlZU8yaDlZZXhaWU1kODRmZEM1OG1OS3Ffb2xTRXdDN0l1b2szR3lZNlRHRU1zRkI3Q05paWV1N29hNkhJVHBHYlJjYkZaRmd0VFZKRkg3TmtEcVdnTVkxMzBnMm9jRElzSTdKMHZqSmlSN1lqdElSN2hiV2M1ZlJrTGFzMjRmZGhNRS1KUzF0dWIxSVVBdjlKU0lET09adXdQTEhULUVoa1hCUUNFOUk3SjQ5cGtRd2phblhKbWtNWnBkYUpyQzk?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPMEsybGxLRGZKV3FOR3hvODd2T1loZDhVQWNKNTkwWC12NGRfRUQ2dXVQTlY4UmFlZGFKZ3hlZU8yaDlZZXhaWU1kODRmZEM1OG1OS3Ffb2xTRXdDN0l1b2szR3lZNlRHRU1zRkI3Q05paWV1N29hNkhJVHBHYlJjYkZaRmd0VFZKRkg3TmtEcVdnTVkxMzBnMm9jRElzSTdKMHZqSmlSN1lqdElSN2hiV2M1ZlJrTGFzMjRmZGhNRS1KUzF0dWIxSVVBdjlKU0lET09adXdQTEhULUVoa1hCUUNFOUk3SjQ5cGtRd2phblhKbWtNWnBkYUpyQzk?oc=5",
+      "source": "Amarillo Tribune",
+      "source_id": "gn_aquifers",
+      "source_site": "https://news.google.com/",
+      "category": "local",
+      "scope": "local",
+      "summary": "Don’t Miss: Panhandle Groundwater Conservation District requests more water use and conservation effort details from Fermi America Amarillo Tribune",
+      "author": "",
+      "image": "",
+      "published": "2026-11-20T08:00:00+00:00",
+      "published_ts": 1795161600,
+      "local": true,
+      "tags": [
+        "hill-country",
+        "policy"
+      ],
+      "score": 1.84,
+      "raw_score": 20.7,
+      "matched": {
+        "water": [
+          "groundwater"
+        ],
+        "policy": [
+          "conservation district"
+        ],
+        "region": [
+          "groundwater conservation district"
         ]
       }
     },
@@ -1811,7 +1843,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 1.77,
+      "score": 1.74,
       "raw_score": 29.6,
       "matched": {
         "water": [
@@ -1844,7 +1876,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 1.75,
+      "score": 1.71,
       "raw_score": 13.6,
       "matched": {
         "water": [
@@ -1871,7 +1903,7 @@
       "tags": [
         "rainwater"
       ],
-      "score": 1.68,
+      "score": 1.64,
       "raw_score": 30.0,
       "matched": {
         "rainwater": [
@@ -1898,7 +1930,34 @@
       "tags": [
         "hill-country"
       ],
-      "score": 1.66,
+      "score": 1.63,
+      "raw_score": 13.9,
+      "matched": {
+        "water": [
+          "flooding"
+        ]
+      }
+    },
+    {
+      "id": "gn_hays_blanco:873e30140f",
+      "title": "Hollywood residents fill sandbags, prepare homes for expected flooding from king tides, torrential downpours",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02bmd2bWYyTTdld25KSzU5eEJEOUZGVE1XZlBCb19NdzR0SnN4bTIzdE1hN3VjQ3hWNXJQZGo4dXBtcXdpQ3hjbHpMSFRXRWM0V1IxaTZlWWRrRXVBbWwzMmFvTmNnejBnOFU4SmJWRTJ4cTJXSzJPWmpvSUdzRnM?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02bmd2bWYyTTdld25KSzU5eEJEOUZGVE1XZlBCb19NdzR0SnN4bTIzdE1hN3VjQ3hWNXJQZGo4dXBtcXdpQ3hjbHpMSFRXRWM0V1IxaTZlWWRrRXVBbWwzMmFvTmNnejBnOFU4SmJWRTJ4cTJXSzJPWmpvSUdzRnM?oc=5",
+      "source": "WSVN",
+      "source_id": "gn_hays_blanco",
+      "source_site": "https://news.google.com/",
+      "category": "local",
+      "scope": "local",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-11-24T08:00:00+00:00",
+      "published_ts": 1795507200,
+      "local": true,
+      "tags": [
+        "hill-country"
+      ],
+      "score": 1.63,
       "raw_score": 13.9,
       "matched": {
         "water": [
@@ -1925,7 +1984,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 0.98,
+      "score": 0.96,
       "raw_score": 17.6,
       "matched": {
         "water": [
@@ -1956,7 +2015,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 0.81,
+      "score": 0.79,
       "raw_score": 17.8,
       "matched": {
         "water": [
@@ -1984,7 +2043,7 @@
       "published_ts": 1794750805,
       "local": false,
       "tags": [],
-      "score": 0.72,
+      "score": 0.7,
       "raw_score": 11.0,
       "matched": {
         "water": [
@@ -2013,7 +2072,7 @@
       "published_ts": 1794482820,
       "local": false,
       "tags": [],
-      "score": 0.59,
+      "score": 0.58,
       "raw_score": 11.2,
       "matched": {
         "positive": [
@@ -2033,9 +2092,9 @@
       "scope": "local",
       "status": "ok",
       "http_status": 200,
-      "item_count": 69,
+      "item_count": 70,
       "error": null,
-      "ms": 364
+      "ms": 376
     },
     {
       "id": "gn_hays_blanco",
@@ -2046,9 +2105,9 @@
       "scope": "local",
       "status": "ok",
       "http_status": 200,
-      "item_count": 68,
+      "item_count": 69,
       "error": null,
-      "ms": 373
+      "ms": 471
     },
     {
       "id": "gn_aquifers",
@@ -2059,9 +2118,9 @@
       "scope": "local",
       "status": "ok",
       "http_status": 200,
-      "item_count": 60,
+      "item_count": 58,
       "error": null,
-      "ms": 394
+      "ms": 338
     },
     {
       "id": "gn_ctx_drought",
@@ -2074,7 +2133,7 @@
       "http_status": 200,
       "item_count": 59,
       "error": null,
-      "ms": 372
+      "ms": 399
     },
     {
       "id": "gn_texas_tribune_water",
@@ -2085,9 +2144,9 @@
       "scope": "state",
       "status": "ok",
       "http_status": 200,
-      "item_count": 69,
+      "item_count": 67,
       "error": null,
-      "ms": 495
+      "ms": 620
     },
     {
       "id": "austin_monitor",
@@ -2100,7 +2159,7 @@
       "http_status": 200,
       "item_count": 12,
       "error": null,
-      "ms": 316
+      "ms": 168
     },
     {
       "id": "san_antonio_report",
@@ -2113,7 +2172,7 @@
       "http_status": 200,
       "item_count": 10,
       "error": null,
-      "ms": 159
+      "ms": 99
     },
     {
       "id": "gn_community_impact",
@@ -2126,7 +2185,7 @@
       "http_status": 200,
       "item_count": 100,
       "error": null,
-      "ms": 437
+      "ms": 457
     },
     {
       "id": "gn_rainwater_research",
@@ -2139,7 +2198,7 @@
       "http_status": 200,
       "item_count": 44,
       "error": null,
-      "ms": 328
+      "ms": 336
     },
     {
       "id": "gn_water_quality_research",
@@ -2152,7 +2211,7 @@
       "http_status": 200,
       "item_count": 100,
       "error": null,
-      "ms": 598
+      "ms": 556
     },
     {
       "id": "sciencedaily_water",
@@ -2165,7 +2224,7 @@
       "http_status": 200,
       "item_count": 60,
       "error": null,
-      "ms": 115
+      "ms": 151
     },
     {
       "id": "sciencedaily_drought",
@@ -2178,7 +2237,7 @@
       "http_status": 200,
       "item_count": 60,
       "error": null,
-      "ms": 114
+      "ms": 105
     },
     {
       "id": "phys_org_environment",
@@ -2191,7 +2250,7 @@
       "http_status": 200,
       "item_count": 30,
       "error": null,
-      "ms": 445
+      "ms": 188
     },
     {
       "id": "gn_rainwater_policy",
@@ -2204,7 +2263,7 @@
       "http_status": 200,
       "item_count": 50,
       "error": null,
-      "ms": 333
+      "ms": 350
     },
     {
       "id": "gn_texas_water_policy",
@@ -2215,9 +2274,9 @@
       "scope": "state",
       "status": "ok",
       "http_status": 200,
-      "item_count": 80,
+      "item_count": 76,
       "error": null,
-      "ms": 464
+      "ms": 538
     },
     {
       "id": "gn_water_rebates",
@@ -2230,7 +2289,7 @@
       "http_status": 200,
       "item_count": 10,
       "error": null,
-      "ms": 291
+      "ms": 340
     },
     {
       "id": "gn_epa_water",
@@ -2243,7 +2302,7 @@
       "http_status": 200,
       "item_count": 66,
       "error": null,
-      "ms": 357
+      "ms": 451
     },
     {
       "id": "circle_of_blue",
@@ -2256,7 +2315,7 @@
       "http_status": 200,
       "item_count": 12,
       "error": null,
-      "ms": 252
+      "ms": 83
     },
     {
       "id": "gn_good_environment_news",
@@ -2269,7 +2328,7 @@
       "http_status": 200,
       "item_count": 100,
       "error": null,
-      "ms": 523
+      "ms": 456
     },
     {
       "id": "reasons_to_be_cheerful",
@@ -2282,7 +2341,7 @@
       "http_status": 200,
       "item_count": 10,
       "error": null,
-      "ms": 392
+      "ms": 187
     },
     {
       "id": "anthropocene",
@@ -2295,7 +2354,7 @@
       "http_status": null,
       "item_count": 0,
       "error": "RemoteDisconnected: Remote end closed connection without response",
-      "ms": 4870
+      "ms": 4682
     },
     {
       "id": "yale_e360",
@@ -2308,7 +2367,7 @@
       "http_status": 200,
       "item_count": 100,
       "error": null,
-      "ms": 405
+      "ms": 140
     },
     {
       "id": "grist",
@@ -2321,22 +2380,22 @@
       "http_status": 200,
       "item_count": 20,
       "error": null,
-      "ms": 217
+      "ms": 188
     }
   ],
   "stats": {
     "feeds_total": 23,
     "feeds_ok": 22,
     "feeds_failed": 1,
-    "entries_seen": 1189,
-    "candidates": 200,
-    "after_dedupe": 166,
-    "published": 68,
+    "entries_seen": 1183,
+    "candidates": 202,
+    "after_dedupe": 167,
+    "published": 70,
     "rejected": {
       "score": 31,
-      "stale": 238,
+      "stale": 241,
       "blocked": 20,
-      "off_topic": 700
+      "off_topic": 689
     }
   }
 }
