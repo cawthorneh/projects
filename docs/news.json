@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T05:38:46+00:00",
+  "generated_at": "2026-12-27T13:08:43+00:00",
   "window_days": 45,
   "categories": [
     {
@@ -7,14 +7,14 @@
       "label": "Local Water News",
       "short": "Local",
       "blurb": "Aquifers, drought status, and water supply across the Texas Hill Country.",
-      "count": 31
+      "count": 32
     },
     {
       "id": "research",
       "label": "Research",
       "short": "Research",
       "blurb": "New science on rainwater harvesting, water quality, and catchment.",
-      "count": 12
+      "count": 14
     },
     {
       "id": "policy",
@@ -28,16 +28,47 @@
       "label": "Good Climate News",
       "short": "Good News",
       "blurb": "Restoration, breakthroughs, and progress worth reading about.",
-      "count": 10
+      "count": 9
     }
   ],
   "counts": {
-    "local": 31,
-    "research": 12,
+    "local": 32,
+    "research": 14,
     "policy": 16,
-    "positive": 10
+    "positive": 9
   },
   "items": [
+    {
+      "id": "gn_rainwater_research:49c4fe6b95",
+      "title": "Nashik: Petitioners Challenge NMC’s Claim Of Rainwater Harvesting At 71 Buildings",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUhmNmNBa0s0ajd0eFU5OHlNNHR1YmJ3RExzRm9jVlhiZDV0eFo1bHV6eWdRRkVUUmJmRlBuN002ZnNMYlBteTUwTmhwbUZ6U0g4Q204MXpFcVZsbnY2a3NyTnh3dXZNaHZYZHRxVmpOS1ZBa2pLay14QllaR3N5VFV2Nk80YWtsSS0tRnBxX0I4UG5JWk8tNTBJR3FxRHZoeUJVUmZFRlhONGswcWViSDBXVzVTZjDSAbwBQVVfeXFMTmd5a01SVVpZd1VKaTZJdnJJZDZSMTQxOTY1bjhZSDg1VmNSbWhULWtzYlpHZFlWS0k5V0oxRUNoQ015M1c1bTd6WEhxbFhsV242aHpuNWFxUGtFcDBKcV9HLU1LWXNYZDc4NE1XRExab3hnVXpjX2RNYU1zSDFDMGk5bjNQdGpUNWliUWVqczU4QjljOUNiV3hJeDdBUUZNR0tKYkZTZmVjOFQ1cy11QWZHZ3QzYTF3UWtTTnM?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUhmNmNBa0s0ajd0eFU5OHlNNHR1YmJ3RExzRm9jVlhiZDV0eFo1bHV6eWdRRkVUUmJmRlBuN002ZnNMYlBteTUwTmhwbUZ6U0g4Q204MXpFcVZsbnY2a3NyTnh3dXZNaHZYZHRxVmpOS1ZBa2pLay14QllaR3N5VFV2Nk80YWtsSS0tRnBxX0I4UG5JWk8tNTBJR3FxRHZoeUJVUmZFRlhONGswcWViSDBXVzVTZjDSAbwBQVVfeXFMTmd5a01SVVpZd1VKaTZJdnJJZDZSMTQxOTY1bjhZSDg1VmNSbWhULWtzYlpHZFlWS0k5V0oxRUNoQ015M1c1bTd6WEhxbFhsV242aHpuNWFxUGtFcDBKcV9HLU1LWXNYZDc4NE1XRExab3hnVXpjX2RNYU1zSDFDMGk5bjNQdGpUNWliUWVqczU4QjljOUNiV3hJeDdBUUZNR0tKYkZTZmVjOFQ1cy11QWZHZ3QzYTF3UWtTTnM?oc=5",
+      "source": "Free Press Journal",
+      "source_id": "gn_rainwater_research",
+      "source_site": "https://news.google.com/",
+      "category": "research",
+      "scope": "global",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-12-27T11:50:29+00:00",
+      "published_ts": 1798372229,
+      "local": false,
+      "tags": [
+        "rainwater"
+      ],
+      "score": 35.77,
+      "raw_score": 35.9,
+      "matched": {
+        "rainwater": [
+          "rainwater",
+          "rainwater harvesting"
+        ],
+        "research": [
+          "journal"
+        ]
+      }
+    },
     {
       "id": "gn_rainwater_research:d40201b39a",
       "title": "Hyderabad Can Harvest 141.21 Billion Litres of Rooftop Rainwater Annually: Study",
@@ -57,7 +88,7 @@
       "tags": [
         "rainwater"
       ],
-      "score": 23.92,
+      "score": 23.4,
       "raw_score": 30.9,
       "matched": {
         "rainwater": [
@@ -88,7 +119,7 @@
       "published_ts": 1798215300,
       "local": false,
       "tags": [],
-      "score": 21.0,
+      "score": 20.55,
       "raw_score": 23.4,
       "matched": {
         "water": [
@@ -119,7 +150,7 @@
       "tags": [
         "rainwater"
       ],
-      "score": 20.43,
+      "score": 19.99,
       "raw_score": 29.5,
       "matched": {
         "rainwater": [
@@ -146,7 +177,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 20.11,
+      "score": 19.68,
       "raw_score": 25.9,
       "matched": {
         "water": [
@@ -176,7 +207,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 17.64,
+      "score": 17.27,
       "raw_score": 25.7,
       "matched": {
         "water": [
@@ -205,7 +236,7 @@
       "published_ts": 1798093800,
       "local": false,
       "tags": [],
-      "score": 17.51,
+      "score": 17.13,
       "raw_score": 21.5,
       "matched": {
         "water": [
@@ -233,7 +264,7 @@
       "published_ts": 1798040984,
       "local": false,
       "tags": [],
-      "score": 16.78,
+      "score": 16.42,
       "raw_score": 21.5,
       "matched": {
         "water": [
@@ -261,7 +292,7 @@
       "published_ts": 1798020900,
       "local": false,
       "tags": [],
-      "score": 14.82,
+      "score": 14.5,
       "raw_score": 19.3,
       "matched": {
         "water": [
@@ -269,6 +300,34 @@
         ],
         "policy": [
           "epa"
+        ]
+      }
+    },
+    {
+      "id": "gn_water_quality_research:224578cbee",
+      "title": "Drought and human pressures increase biodiversity losses in chalk streams, study finds",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQTlnZzliMXdUcHBMbGN0TW9TeE1PbFIyM0NOV2VmcTBsZFkzRDRFT2kwMFVCczduZ0EtdDBwQXAyaDVJSnRjTmtnbldKMlBHM1doTkdkSTdRWXVGeHMxNnFXcEZpTFRCTms5cElBQ2o2RWZwQmE3aGd1UXVsVTV5VHYxWEl6amtHdFRMdFRieHNnck1tdGt0bnA1WGhUNlFVSTRUci1tOVpzWGZCWE5NMFhvRzRmNUdnWGZwWmN0MER5b05HZlpNcQ?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQTlnZzliMXdUcHBMbGN0TW9TeE1PbFIyM0NOV2VmcTBsZFkzRDRFT2kwMFVCczduZ0EtdDBwQXAyaDVJSnRjTmtnbldKMlBHM1doTkdkSTdRWXVGeHMxNnFXcEZpTFRCTms5cElBQ2o2RWZwQmE3aGd1UXVsVTV5VHYxWEl6amtHdFRMdFRieHNnck1tdGt0bnA1WGhUNlFVSTRUci1tOVpzWGZCWE5NMFhvRzRmNUdnWGZwWmN0MER5b05HZlpNcQ?oc=5",
+      "source": "Water Magazine",
+      "source_id": "gn_water_quality_research",
+      "source_site": "https://news.google.com/",
+      "category": "research",
+      "scope": "global",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-12-23T04:20:46+00:00",
+      "published_ts": 1797999646,
+      "local": false,
+      "tags": [],
+      "score": 14.33,
+      "raw_score": 19.4,
+      "matched": {
+        "water": [
+          "drought"
+        ],
+        "research": [
+          "study"
         ]
       }
     },
@@ -291,7 +350,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 14.48,
+      "score": 14.17,
       "raw_score": 29.8,
       "matched": {
         "water": [
@@ -324,7 +383,7 @@
       "published_ts": 1797957997,
       "local": false,
       "tags": [],
-      "score": 14.09,
+      "score": 13.79,
       "raw_score": 19.3,
       "matched": {
         "water": [
@@ -352,7 +411,7 @@
       "published_ts": 1797976380,
       "local": false,
       "tags": [],
-      "score": 13.19,
+      "score": 12.91,
       "raw_score": 17.8,
       "matched": {
         "water": [
@@ -380,7 +439,7 @@
       "published_ts": 1797599960,
       "local": false,
       "tags": [],
-      "score": 13.04,
+      "score": 12.76,
       "raw_score": 23.8,
       "matched": {
         "water": [
@@ -411,7 +470,7 @@
       "published_ts": 1797937200,
       "local": false,
       "tags": [],
-      "score": 12.78,
+      "score": 12.51,
       "raw_score": 17.8,
       "matched": {
         "water": [
@@ -441,7 +500,7 @@
       "tags": [
         "rainwater"
       ],
-      "score": 11.92,
+      "score": 11.67,
       "raw_score": 35.9,
       "matched": {
         "rainwater": [
@@ -471,7 +530,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 11.57,
+      "score": 11.32,
       "raw_score": 25.8,
       "matched": {
         "water": [
@@ -499,7 +558,7 @@
       "published_ts": 1797544580,
       "local": false,
       "tags": [],
-      "score": 11.27,
+      "score": 11.03,
       "raw_score": 21.5,
       "matched": {
         "water": [
@@ -527,7 +586,7 @@
       "published_ts": 1797375161,
       "local": false,
       "tags": [],
-      "score": 10.71,
+      "score": 10.48,
       "raw_score": 23.4,
       "matched": {
         "water": [
@@ -558,7 +617,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 10.51,
+      "score": 10.28,
       "raw_score": 17.2,
       "matched": {
         "water": [
@@ -586,7 +645,7 @@
       "published_ts": 1797518880,
       "local": false,
       "tags": [],
-      "score": 9.96,
+      "score": 9.75,
       "raw_score": 19.4,
       "matched": {
         "water": [
@@ -614,7 +673,7 @@
       "published_ts": 1797960319,
       "local": false,
       "tags": [],
-      "score": 9.88,
+      "score": 9.66,
       "raw_score": 13.5,
       "matched": {
         "positive": [
@@ -642,7 +701,7 @@
         "rainwater",
         "hill-country"
       ],
-      "score": 9.81,
+      "score": 9.6,
       "raw_score": 48.0,
       "matched": {
         "rainwater": [
@@ -675,7 +734,7 @@
       "published_ts": 1797368288,
       "local": false,
       "tags": [],
-      "score": 9.69,
+      "score": 9.48,
       "raw_score": 21.3,
       "matched": {
         "water": [
@@ -706,7 +765,7 @@
       "tags": [
         "research"
       ],
-      "score": 9.15,
+      "score": 8.95,
       "raw_score": 13.5,
       "matched": {
         "research": [
@@ -736,7 +795,7 @@
       "tags": [
         "policy"
       ],
-      "score": 9.12,
+      "score": 8.92,
       "raw_score": 20.8,
       "matched": {
         "water": [
@@ -767,7 +826,7 @@
       "published_ts": 1797494400,
       "local": false,
       "tags": [],
-      "score": 8.81,
+      "score": 8.62,
       "raw_score": 17.5,
       "matched": {
         "positive": [
@@ -795,7 +854,7 @@
       "published_ts": 1797321600,
       "local": false,
       "tags": [],
-      "score": 8.5,
+      "score": 8.32,
       "raw_score": 19.4,
       "matched": {
         "water": [
@@ -823,7 +882,7 @@
       "published_ts": 1797321600,
       "local": false,
       "tags": [],
-      "score": 8.5,
+      "score": 8.32,
       "raw_score": 19.4,
       "matched": {
         "water": [
@@ -853,7 +912,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 8.38,
+      "score": 8.21,
       "raw_score": 17.6,
       "matched": {
         "water": [
@@ -879,7 +938,7 @@
       "published_ts": 1797148800,
       "local": false,
       "tags": [],
-      "score": 8.32,
+      "score": 8.14,
       "raw_score": 21.8,
       "matched": {
         "water": [
@@ -888,34 +947,6 @@
         ],
         "region": [
           "texas"
-        ]
-      }
-    },
-    {
-      "id": "gn_water_quality_research:e414ce4c21",
-      "title": "Poor ocean water quality at Santa Monica Pier caused by bird droppings, research finds",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNEdDemtYYmQ5TE1KY0R5WWtmSlhSY3M4YVV4QzdIQjBFWFcxc21EdDdfX0pVWHhTMDU2aHg1MUdmb0dDY0VpN25CekxDNUdERlJkSXkzZVFzNHczWHJrT3MyOWJ4M0lpR1dNTzZDUDFIMjlpQWFoRV9TY3liUFJJN19wSEdFbko1RFY3N0pyUjZYc2h1MjFPQTR3Z1VrTFU?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNEdDemtYYmQ5TE1KY0R5WWtmSlhSY3M4YVV4QzdIQjBFWFcxc21EdDdfX0pVWHhTMDU2aHg1MUdmb0dDY0VpN25CekxDNUdERlJkSXkzZVFzNHczWHJrT3MyOWJ4M0lpR1dNTzZDUDFIMjlpQWFoRV9TY3liUFJJN19wSEdFbko1RFY3N0pyUjZYc2h1MjFPQTR3Z1VrTFU?oc=5",
-      "source": "CBS News",
-      "source_id": "gn_water_quality_research",
-      "source_site": "https://news.google.com/",
-      "category": "research",
-      "scope": "global",
-      "summary": "",
-      "author": "",
-      "image": "",
-      "published": "2026-12-14T08:00:00+00:00",
-      "published_ts": 1797235200,
-      "local": false,
-      "tags": [],
-      "score": 7.93,
-      "raw_score": 19.4,
-      "matched": {
-        "water": [
-          "water quality"
-        ],
-        "research": [
-          "research"
         ]
       }
     },
@@ -939,7 +970,7 @@
         "hill-country",
         "policy"
       ],
-      "score": 6.62,
+      "score": 6.48,
       "raw_score": 16.2,
       "matched": {
         "water": [
@@ -967,7 +998,7 @@
       "published_ts": 1797436630,
       "local": false,
       "tags": [],
-      "score": 6.39,
+      "score": 6.26,
       "raw_score": 13.3,
       "matched": {
         "water": [
@@ -994,7 +1025,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 6.37,
+      "score": 6.23,
       "raw_score": 13.7,
       "matched": {
         "water": [
@@ -1021,7 +1052,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 6.08,
+      "score": 5.95,
       "raw_score": 13.6,
       "matched": {
         "water": [
@@ -1048,7 +1079,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 6.06,
+      "score": 5.93,
       "raw_score": 13.6,
       "matched": {
         "water": [
@@ -1076,7 +1107,7 @@
         "hill-country",
         "policy"
       ],
-      "score": 5.99,
+      "score": 5.86,
       "raw_score": 20.7,
       "matched": {
         "water": [
@@ -1108,7 +1139,7 @@
       "published_ts": 1797321600,
       "local": false,
       "tags": [],
-      "score": 5.92,
+      "score": 5.79,
       "raw_score": 13.5,
       "matched": {
         "water": [
@@ -1133,7 +1164,7 @@
       "published_ts": 1797432440,
       "local": false,
       "tags": [],
-      "score": 5.51,
+      "score": 5.39,
       "raw_score": 11.5,
       "matched": {
         "water": [
@@ -1163,7 +1194,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 4.97,
+      "score": 4.86,
       "raw_score": 29.9,
       "matched": {
         "water": [
@@ -1194,7 +1225,7 @@
       "published_ts": 1796652918,
       "local": false,
       "tags": [],
-      "score": 4.95,
+      "score": 4.84,
       "raw_score": 19.3,
       "matched": {
         "water": [
@@ -1224,7 +1255,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 4.94,
+      "score": 4.83,
       "raw_score": 25.9,
       "matched": {
         "water": [
@@ -1255,7 +1286,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 4.94,
+      "score": 4.83,
       "raw_score": 25.9,
       "matched": {
         "water": [
@@ -1285,7 +1316,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 4.55,
+      "score": 4.45,
       "raw_score": 13.7,
       "matched": {
         "water": [
@@ -1310,7 +1341,7 @@
       "published_ts": 1796630400,
       "local": false,
       "tags": [],
-      "score": 4.48,
+      "score": 4.38,
       "raw_score": 17.8,
       "matched": {
         "water": [
@@ -1338,7 +1369,7 @@
       "published_ts": 1796198400,
       "local": false,
       "tags": [],
-      "score": 4.24,
+      "score": 4.15,
       "raw_score": 23.8,
       "matched": {
         "water": [
@@ -1369,7 +1400,7 @@
       "published_ts": 1796198400,
       "local": false,
       "tags": [],
-      "score": 4.24,
+      "score": 4.15,
       "raw_score": 23.8,
       "matched": {
         "water": [
@@ -1402,7 +1433,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 4.09,
+      "score": 4.0,
       "raw_score": 13.2,
       "matched": {
         "water": [
@@ -1427,7 +1458,7 @@
       "published_ts": 1798122008,
       "local": false,
       "tags": [],
-      "score": 3.91,
+      "score": 3.83,
       "raw_score": 4.7,
       "matched": {
         "water": [
@@ -1457,7 +1488,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 3.82,
+      "score": 3.73,
       "raw_score": 13.2,
       "matched": {
         "water": [
@@ -1482,7 +1513,7 @@
       "published_ts": 1796284800,
       "local": false,
       "tags": [],
-      "score": 3.68,
+      "score": 3.6,
       "raw_score": 19.3,
       "matched": {
         "water": [
@@ -1512,7 +1543,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 3.56,
+      "score": 3.48,
       "raw_score": 13.2,
       "matched": {
         "water": [
@@ -1539,7 +1570,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 3.48,
+      "score": 3.41,
       "raw_score": 25.8,
       "matched": {
         "water": [
@@ -1570,11 +1601,38 @@
       "tags": [
         "hill-country"
       ],
-      "score": 2.7,
+      "score": 2.64,
       "raw_score": 13.2,
       "matched": {
         "water": [
           "water supply"
+        ]
+      }
+    },
+    {
+      "id": "gn_aquifers:e7e5aaaae4",
+      "title": "TSMC eyes Brazos Valley for new chip factory. What does this mean for the groundwater supply?",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZVFuaGtWNGZOWlZvazYtZmEwcTZUNlljMG5mSFFyQWxGSkRaOTduNVdGM2hGWnlUYTZpaDBtaHExSElCYW9VdlluTTd0T3FOUnB1QmJweFlfMHpmWW4tODlwbEtrVnZiV1pTazc1NVlnRVZxZlhfdnZSRXd3QlNGYV9UMDlaNFV5RHNhOWl0UzRYY3IycnB4VFNvcHpEX1EyR3ZPd0NNdmpJQlpMdHhLaHRfM01nM1ZUaklVV3J3YWVLYkRKai1yVFpGN1M5WmhMX3ZFS3puSWo2NzhoYWFrZ2lzbzBwazZHeGZsUUR6b2Y2dnJXQkE?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZVFuaGtWNGZOWlZvazYtZmEwcTZUNlljMG5mSFFyQWxGSkRaOTduNVdGM2hGWnlUYTZpaDBtaHExSElCYW9VdlluTTd0T3FOUnB1QmJweFlfMHpmWW4tODlwbEtrVnZiV1pTazc1NVlnRVZxZlhfdnZSRXd3QlNGYV9UMDlaNFV5RHNhOWl0UzRYY3IycnB4VFNvcHpEX1EyR3ZPd0NNdmpJQlpMdHhLaHRfM01nM1ZUaklVV3J3YWVLYkRKai1yVFpGN1M5WmhMX3ZFS3puSWo2NzhoYWFrZ2lzbzBwazZHeGZsUUR6b2Y2dnJXQkE?oc=5",
+      "source": "KXXV",
+      "source_id": "gn_aquifers",
+      "source_site": "https://news.google.com/",
+      "category": "local",
+      "scope": "local",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-12-03T08:00:00+00:00",
+      "published_ts": 1796284800,
+      "local": true,
+      "tags": [
+        "hill-country"
+      ],
+      "score": 2.56,
+      "raw_score": 13.7,
+      "matched": {
+        "water": [
+          "groundwater"
         ]
       }
     },
@@ -1597,7 +1655,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 2.47,
+      "score": 2.42,
       "raw_score": 29.8,
       "matched": {
         "water": [
@@ -1634,7 +1692,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 2.29,
+      "score": 2.24,
       "raw_score": 29.6,
       "matched": {
         "water": [
@@ -1665,7 +1723,7 @@
       "published_ts": 1797931800,
       "local": false,
       "tags": [],
-      "score": 2.22,
+      "score": 2.17,
       "raw_score": 3.1,
       "matched": {
         "water": [
@@ -1690,7 +1748,7 @@
       "published_ts": 1797163179,
       "local": false,
       "tags": [],
-      "score": 2.12,
+      "score": 2.08,
       "raw_score": 5.5,
       "matched": {
         "water": [
@@ -1702,6 +1760,38 @@
         ],
         "non_us": [
           "britain"
+        ]
+      }
+    },
+    {
+      "id": "gn_rainwater_research:9d28a0a7ed",
+      "title": "Punjab University scientist presents satellite-based rainwater harvesting research at UN meeting",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSEhYQkRHdjJwZjZJSWswRllQZTh6SXYxV3RMU2d4SzRDdUc2S01UM2hRZ1BPMGhudDNJYVpTXzZuUGNyX1d5Z0ZxMVYycjFoTEFKYURZM0VESlRwcGpTcnpxNEFkNHRsU283dU5lRWVJVklZV205VGxxb1R2d3Y1NUQ2dlpvMmJNVHN5blh2V29VV3UyRnJZOVlDcGk?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSEhYQkRHdjJwZjZJSWswRllQZTh6SXYxV3RMU2d4SzRDdUc2S01UM2hRZ1BPMGhudDNJYVpTXzZuUGNyX1d5Z0ZxMVYycjFoTEFKYURZM0VESlRwcGpTcnpxNEFkNHRsU283dU5lRWVJVklZV205VGxxb1R2d3Y1NUQ2dlpvMmJNVHN5blh2V29VV3UyRnJZOVlDcGk?oc=5",
+      "source": "UrduPoint",
+      "source_id": "gn_rainwater_research",
+      "source_site": "https://news.google.com/",
+      "category": "research",
+      "scope": "global",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-11-15T08:00:00+00:00",
+      "published_ts": 1794729600,
+      "local": false,
+      "tags": [
+        "rainwater"
+      ],
+      "score": 2.03,
+      "raw_score": 37.9,
+      "matched": {
+        "rainwater": [
+          "rainwater",
+          "rainwater harvesting"
+        ],
+        "research": [
+          "research",
+          "university"
         ]
       }
     },
@@ -1724,7 +1814,7 @@
       "tags": [
         "policy"
       ],
-      "score": 1.95,
+      "score": 1.91,
       "raw_score": 3.1,
       "matched": {
         "policy": [
@@ -1754,7 +1844,7 @@
       "tags": [
         "rainwater"
       ],
-      "score": 1.83,
+      "score": 1.8,
       "raw_score": 35.9,
       "matched": {
         "rainwater": [
@@ -1763,6 +1853,36 @@
         ],
         "research": [
           "university"
+        ]
+      }
+    },
+    {
+      "id": "gn_hays_blanco:eac5c390f4",
+      "title": "Residents demand water quality protections for Canyon Lake",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0I0TmZqVDJZVEZFWFhNVHFVbWNnM2FoVzlTaW5fTjhETFJfM0h5dkdHNHdqclpoN2lkSzhhdEoxMUNuUDhJc0txNXZqblpoREVQUTl1RVFGQXNnbVZ5cWdVOERrODNGZVZmVFJuYl9qckhxZF9yQ2J0MDFDSVRjcjUwMmxTUmI2a1NLTllnTjdJTW90c1lIUndZRVJGTk9melAzZXpFTFk5bmVnajBWaEx1dV9jX0ZuZFRCYQ?oc=5",
+      "canonical": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0I0TmZqVDJZVEZFWFhNVHFVbWNnM2FoVzlTaW5fTjhETFJfM0h5dkdHNHdqclpoN2lkSzhhdEoxMUNuUDhJc0txNXZqblpoREVQUTl1RVFGQXNnbVZ5cWdVOERrODNGZVZmVFJuYl9qckhxZF9yQ2J0MDFDSVRjcjUwMmxTUmI2a1NLTllnTjdJTW90c1lIUndZRVJGTk9melAzZXpFTFk5bmVnajBWaEx1dV9jX0ZuZFRCYQ?oc=5",
+      "source": "KVUE",
+      "source_id": "gn_hays_blanco",
+      "source_site": "https://news.google.com/",
+      "category": "local",
+      "scope": "local",
+      "summary": "",
+      "author": "",
+      "image": "",
+      "published": "2026-11-18T08:00:00+00:00",
+      "published_ts": 1794988800,
+      "local": true,
+      "tags": [
+        "hill-country"
+      ],
+      "score": 1.71,
+      "raw_score": 25.9,
+      "matched": {
+        "water": [
+          "water quality"
+        ],
+        "local": [
+          "canyon lake"
         ]
       }
     },
@@ -1785,7 +1905,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 1.68,
+      "score": 1.64,
       "raw_score": 17.6,
       "matched": {
         "water": [
@@ -1819,7 +1939,7 @@
         "hill-country",
         "policy"
       ],
-      "score": 1.6,
+      "score": 1.57,
       "raw_score": 20.7,
       "matched": {
         "water": [
@@ -1852,7 +1972,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 1.52,
+      "score": 1.49,
       "raw_score": 13.9,
       "matched": {
         "water": [
@@ -1879,7 +1999,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 1.51,
+      "score": 1.48,
       "raw_score": 25.8,
       "matched": {
         "water": [
@@ -1909,7 +2029,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 1.51,
+      "score": 1.48,
       "raw_score": 29.6,
       "matched": {
         "water": [
@@ -1942,38 +2062,11 @@
       "tags": [
         "rainwater"
       ],
-      "score": 1.43,
+      "score": 1.4,
       "raw_score": 30.0,
       "matched": {
         "rainwater": [
           "rainwater"
-        ]
-      }
-    },
-    {
-      "id": "gn_hays_blanco:f082cdd675",
-      "title": "Broward mobile home residents brace for more flooding, asking officials for standby pump",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdURiRzJQalFtNzZnYzJ0Y1dqb0ZKWDVFNVBmejUtazB3Q09TRjZJNmlUR3RNQVBpLWFYY29wR250RGtaT3liRFFPMGFFakk3MzM2WkpQNkFrMHdwOUFuQ011ODhTTmNXUDVhNEpFRHN6elpEc1ZycTNNd0RGeElHRFAtZk56aXJLYzNQb1B3SDZzS2NzYjc0Wjluc0VjNjVkUTBmMTV3?oc=5",
-      "canonical": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdURiRzJQalFtNzZnYzJ0Y1dqb0ZKWDVFNVBmejUtazB3Q09TRjZJNmlUR3RNQVBpLWFYY29wR250RGtaT3liRFFPMGFFakk3MzM2WkpQNkFrMHdwOUFuQ011ODhTTmNXUDVhNEpFRHN6elpEc1ZycTNNd0RGeElHRFAtZk56aXJLYzNQb1B3SDZzS2NzYjc0Wjluc0VjNjVkUTBmMTV3?oc=5",
-      "source": "CBS News",
-      "source_id": "gn_hays_blanco",
-      "source_site": "https://news.google.com/",
-      "category": "local",
-      "scope": "local",
-      "summary": "",
-      "author": "",
-      "image": "",
-      "published": "2026-11-24T08:00:00+00:00",
-      "published_ts": 1795507200,
-      "local": true,
-      "tags": [
-        "hill-country"
-      ],
-      "score": 1.42,
-      "raw_score": 13.9,
-      "matched": {
-        "water": [
-          "flooding"
         ]
       }
     },
@@ -1996,7 +2089,7 @@
       "tags": [
         "hill-country"
       ],
-      "score": 1.15,
+      "score": 1.12,
       "raw_score": 17.8,
       "matched": {
         "water": [
@@ -2027,7 +2120,7 @@
       "published_ts": 1794750805,
       "local": false,
       "tags": [],
-      "score": 0.61,
+      "score": 0.6,
       "raw_score": 11.0,
       "matched": {
         "water": [
@@ -2036,32 +2129,6 @@
         ],
         "research": [
           "scientists"
-        ]
-      }
-    },
-    {
-      "id": "yale_e360:09b87ece13",
-      "title": "Power Shift: State Election Wins Open Path for Climate Progress",
-      "url": "https://e360.yale.edu/features/2026-midterm-elections-states-environment",
-      "canonical": "https://e360.yale.edu/features/2026-midterm-elections-states-environment",
-      "source": "Yale Environment 360",
-      "source_id": "yale_e360",
-      "source_site": "https://e360.yale.edu/",
-      "category": "positive",
-      "scope": "global",
-      "summary": "In the U.S. midterm elections, Democrats won control of governorships and state legislatures across the country. At a time of public outcry over data centers and rising electricity costs, incoming leaders will have a mandate to rein in polluters, constrain utilities, and advance clean energy. Read more on E360 →",
-      "author": "",
-      "image": "",
-      "published": "2026-11-12T06:27:00-05:00",
-      "published_ts": 1794482820,
-      "local": false,
-      "tags": [],
-      "score": 0.5,
-      "raw_score": 11.2,
-      "matched": {
-        "positive": [
-          "progress",
-          "wins"
         ]
       }
     }
@@ -2076,9 +2143,9 @@
       "scope": "local",
       "status": "ok",
       "http_status": 200,
-      "item_count": 74,
+      "item_count": 73,
       "error": null,
-      "ms": 428
+      "ms": 411
     },
     {
       "id": "gn_hays_blanco",
@@ -2091,7 +2158,7 @@
       "http_status": 200,
       "item_count": 67,
       "error": null,
-      "ms": 429
+      "ms": 398
     },
     {
       "id": "gn_aquifers",
@@ -2104,7 +2171,7 @@
       "http_status": 200,
       "item_count": 52,
       "error": null,
-      "ms": 422
+      "ms": 361
     },
     {
       "id": "gn_ctx_drought",
@@ -2115,9 +2182,9 @@
       "scope": "local",
       "status": "ok",
       "http_status": 200,
-      "item_count": 62,
+      "item_count": 63,
       "error": null,
-      "ms": 434
+      "ms": 371
     },
     {
       "id": "gn_texas_tribune_water",
@@ -2128,9 +2195,9 @@
       "scope": "state",
       "status": "ok",
       "http_status": 200,
-      "item_count": 59,
+      "item_count": 56,
       "error": null,
-      "ms": 478
+      "ms": 460
     },
     {
       "id": "austin_monitor",
@@ -2143,7 +2210,7 @@
       "http_status": 200,
       "item_count": 12,
       "error": null,
-      "ms": 257
+      "ms": 161
     },
     {
       "id": "san_antonio_report",
@@ -2156,7 +2223,7 @@
       "http_status": 200,
       "item_count": 10,
       "error": null,
-      "ms": 85
+      "ms": 66
     },
     {
       "id": "gn_community_impact",
@@ -2169,7 +2236,7 @@
       "http_status": 200,
       "item_count": 100,
       "error": null,
-      "ms": 563
+      "ms": 470
     },
     {
       "id": "gn_rainwater_research",
@@ -2180,9 +2247,9 @@
       "scope": "global",
       "status": "ok",
       "http_status": 200,
-      "item_count": 33,
+      "item_count": 34,
       "error": null,
-      "ms": 352
+      "ms": 287
     },
     {
       "id": "gn_water_quality_research",
@@ -2195,7 +2262,7 @@
       "http_status": 200,
       "item_count": 100,
       "error": null,
-      "ms": 548
+      "ms": 485
     },
     {
       "id": "sciencedaily_water",
@@ -2208,7 +2275,7 @@
       "http_status": 200,
       "item_count": 60,
       "error": null,
-      "ms": 252
+      "ms": 150
     },
     {
       "id": "sciencedaily_drought",
@@ -2221,7 +2288,7 @@
       "http_status": 200,
       "item_count": 60,
       "error": null,
-      "ms": 179
+      "ms": 146
     },
     {
       "id": "phys_org_environment",
@@ -2234,7 +2301,7 @@
       "http_status": 200,
       "item_count": 30,
       "error": null,
-      "ms": 325
+      "ms": 304
     },
     {
       "id": "gn_rainwater_policy",
@@ -2245,9 +2312,9 @@
       "scope": "national",
       "status": "ok",
       "http_status": 200,
-      "item_count": 47,
+      "item_count": 48,
       "error": null,
-      "ms": 418
+      "ms": 395
     },
     {
       "id": "gn_texas_water_policy",
@@ -2260,7 +2327,7 @@
       "http_status": 200,
       "item_count": 73,
       "error": null,
-      "ms": 424
+      "ms": 367
     },
     {
       "id": "gn_water_rebates",
@@ -2271,9 +2338,9 @@
       "scope": "national",
       "status": "ok",
       "http_status": 200,
-      "item_count": 11,
+      "item_count": 12,
       "error": null,
-      "ms": 351
+      "ms": 295
     },
     {
       "id": "gn_epa_water",
@@ -2286,7 +2353,7 @@
       "http_status": 200,
       "item_count": 71,
       "error": null,
-      "ms": 461
+      "ms": 387
     },
     {
       "id": "circle_of_blue",
@@ -2299,7 +2366,7 @@
       "http_status": 200,
       "item_count": 12,
       "error": null,
-      "ms": 190
+      "ms": 148
     },
     {
       "id": "gn_good_environment_news",
@@ -2312,7 +2379,7 @@
       "http_status": 200,
       "item_count": 100,
       "error": null,
-      "ms": 500
+      "ms": 451
     },
     {
       "id": "reasons_to_be_cheerful",
@@ -2325,7 +2392,7 @@
       "http_status": 200,
       "item_count": 10,
       "error": null,
-      "ms": 120
+      "ms": 134
     },
     {
       "id": "anthropocene",
@@ -2335,10 +2402,10 @@
       "category": "positive",
       "scope": "global",
       "status": "error",
-      "http_status": null,
+      "http_status": 202,
       "item_count": 0,
-      "error": "RemoteDisconnected: Remote end closed connection without response",
-      "ms": 4754
+      "error": "not valid XML: not well-formed (invalid token): line 1, column 119",
+      "ms": 68
     },
     {
       "id": "yale_e360",
@@ -2351,7 +2418,7 @@
       "http_status": 200,
       "item_count": 100,
       "error": null,
-      "ms": 595
+      "ms": 389
     },
     {
       "id": "grist",
@@ -2364,7 +2431,7 @@
       "http_status": 200,
       "item_count": 20,
       "error": null,
-      "ms": 157
+      "ms": 173
     }
   ],
   "stats": {
@@ -2372,14 +2439,14 @@
     "feeds_ok": 22,
     "feeds_failed": 1,
     "entries_seen": 1163,
-    "candidates": 193,
-    "after_dedupe": 163,
-    "published": 69,
+    "candidates": 195,
+    "after_dedupe": 162,
+    "published": 71,
     "rejected": {
       "score": 31,
-      "stale": 236,
-      "blocked": 22,
-      "off_topic": 681
+      "stale": 238,
+      "blocked": 21,
+      "off_topic": 678
     }
   }
 }
